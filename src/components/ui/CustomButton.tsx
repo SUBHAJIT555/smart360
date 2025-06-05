@@ -32,7 +32,7 @@ const Dot = styled.span<{ isHovered: boolean }>`
   width: ${(props) => (props.isHovered ? "32px" : "16px")};
   height: ${(props) => (props.isHovered ? "32px" : "16px")};
   border-radius: 50%;
-  background: #222;
+  background: #cdea68;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -45,7 +45,7 @@ const Arrow = styled.span<{ isVisible: boolean }>`
   opacity: ${(props) => (props.isVisible ? 1 : 0)};
   transform: ${(props) => (props.isVisible ? "scale(1)" : "scale(0.5)")};
   transition: opacity 0.2s, transform 0.2s;
-  color: #fff;
+  color: #03534c;
   font-size: 1.25rem;
   pointer-events: none;
   position: absolute;

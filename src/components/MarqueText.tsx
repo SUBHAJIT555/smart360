@@ -14,26 +14,25 @@ const MarqueText = () => {
   const { scrollY } = useScroll();
 
   // Parallax: move about section faster than marquee
-  const yFast = useTransform(scrollY, [0, 800], [0, -240]);
+  const yFast = useTransform(scrollY, [0, 1000], [0, -400]);
 
   return (
     <>
       <div
         ref={ref}
-        className="relative w-full overflow-hidden bg-[#03534c] py-6 rounded-t-3xl"
+        className="relative w-full overflow-hidden bg-[#03534c] py-10 rounded-t-3xl"
       >
         <motion.div
           className="whitespace-nowrap flex items-center"
           aria-label="WE ARE SMART 360"
           initial={{ x: 0 }}
-          animate={{ x: [0, -800] }}
-          transition={{ repeat: Infinity, duration: 6, ease: "linear" }}
+          animate={{ x: [0, -1500] }}
+          transition={{ repeat: Infinity, duration: 16, ease: "linear" }}
         >
-          <span className="text-[#babec8] font-bold text-[min(18vw)] tracking-tighter uppercase px-4 py-7 font-hando  select-none leading-none">
+          <span className="text-[#babec8] font-bold text-[min(18vw)] tracking-tighter uppercase px-4 py-10 font-hando  select-none leading-none">
             WE ARE SMART 360 &nbsp; WE ARE SMART 360 &nbsp; WE ARE SMART 360
             &nbsp;
           </span>
-          
         </motion.div>
       </div>
       {/* Parallax About Section */}

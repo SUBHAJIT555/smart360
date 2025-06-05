@@ -45,15 +45,27 @@ const HeroSection = () => {
 
   return (
     <div>
-      <section className="min-h-[70vh] flex items-center">
+      <section className="h-screen flex items-center relative overflow-hidden">
+        {/* Background video */}
+        <video
+          src="https://cdn.pixabay.com/video/2021/11/05/94680-643084362_large.mp4" // Replace with your video URL
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0  w-full h-full object-cover z-0"
+        />
+        {/* Optional: dark overlay for readability */}
+        <div className="absolute inset-0 z-10"></div>
+        {/* Foreground content */}
         <div
           ref={containerRef}
-          className="pl-8 md:pl-24 pt-12 flex flex-col gap-2"
+          className="pl-8 md:pl-24 pt-12 flex flex-col gap-2 flex-1 relative z-20"
         >
-          <h2 className="text-3xl font-thin tracking-tighter">
+          <h2 className="text-3xl font-thin tracking-tighter text-[#03534c]">
             Welcome to Smart 360
           </h2>
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-extrabold leading-none text-secondary tracking-tighter">
+          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#CDEA68] tracking-tighter [-webkit-text-stroke:0.5px_#03534c]">
             WE CREATE
           </h1>
           <div className="flex items-center -space-x-8 min-h-[6rem] w-full">
@@ -61,22 +73,25 @@ const HeroSection = () => {
               ref={imageRef}
               src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80"
               alt="dummy"
-              className={`w-32 h-20 rounded-lg object-cover shadow-lg ${
+              className={`w-36 h-20 rounded-lg object-cover shadow-lg ${
                 showImage ? "" : "opacity-0"
               }`}
             />
             <span
               ref={eyeOpeningRef}
-              className="text-[clamp(2.5rem,8vw,6rem)] font-extrabold leading-none text-secondary tracking-tighter whitespace-nowrap"
+              className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#CDEA68] tracking-tighter whitespace-nowrap [-webkit-text-stroke:0.5px_#03534c]"
               style={{ minWidth: "min-content" }}
             >
               EYE-OPENING
             </span>
           </div>
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-extrabold leading-none text-secondary tracking-tighter">
+          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#CDEA68] tracking-tighter [-webkit-text-stroke:0.5px_#03534c]">
             PRESENTATIONS
           </h1>
-          <CustomButton className="h-[50px] w-fit" text="Get Started With Us" />
+          <CustomButton
+            className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]!"
+            text="Get Started With Us"
+          />
         </div>
       </section>
       <div className="h-px w-full bg-zinc-400 mb-7"></div>
@@ -122,11 +137,11 @@ const HeroSection = () => {
           .marquee {
             width: max-content;
             min-width: 100%;
-            animation: marquee 10s linear infinite;
+            animation: marquee 15s linear infinite;
           }
           @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+            0% { transform: translateX(-50%); }
           }
           .marquee:hover {
             animation-play-state: paused;
