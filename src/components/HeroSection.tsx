@@ -48,7 +48,7 @@ const HeroSection = () => {
       <section className="h-screen flex items-center relative overflow-hidden">
         {/* Background video */}
         <video
-          src="https://cdn.pixabay.com/video/2021/11/05/94680-643084362_large.mp4" // Replace with your video URL
+          src="https://videos.pexels.com/video-files/18069403/18069403-uhd_2560_1440_24fps.mp4" // Replace with your video URL
           autoPlay
           loop
           muted
@@ -79,7 +79,7 @@ const HeroSection = () => {
             />
             <span
               ref={eyeOpeningRef}
-              className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#CDEA68] tracking-tighter whitespace-nowrap [-webkit-text-stroke:0.5px_#03534c]"
+              className="text-[clamp(2.5rem,8vw,6rem)] left-10 font-black leading-none text-[#CDEA68] tracking-tighter whitespace-nowrap [-webkit-text-stroke:0.5px_#03534c]"
               style={{ minWidth: "min-content" }}
             >
               EYE-OPENING
@@ -96,37 +96,37 @@ const HeroSection = () => {
       </section>
       <div className="h-px w-full bg-zinc-400 mb-7"></div>
       <section className="py-12 px-8 md:px-24">
-        <h2 className="text-3xl font-thin tracking-tighter text-[#03534c] mb-8">
+        <h2 className="text-5xl font-thin tracking-tighter text-[#03534c] mb-8">
           Companies we work with
         </h2>
         <div className="overflow-hidden w-full">
-          <div className="marquee flex">
+          <div className="marquee flex gap-16">
             {/* One set of logos, duplicated for seamless loop */}
             {[1, 2, 3, 4, 5].map((_, i) => (
               <div className="flex gap-16 items-center" key={i}>
                 <img
-                  src="https://placehold.co/200x80?text=COMPANY+1"
-                  alt="Company 1"
+                  src="https://placehold.co/200x80/03534c/CDEA68?text=FAB"
+                  alt="FAB"
                   className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80?text=COMPANY+2"
-                  alt="Company 2"
+                  src="https://placehold.co/200x80/03534c/CDEA68?text=HIMALAYA"
+                  alt="Himalaya"
                   className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80?text=COMPANY+3"
-                  alt="Company 3"
+                  src="https://placehold.co/200x80/03534c/CDEA68?text=TALABAT"
+                  alt="Talabat"
                   className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80?text=COMPANY+4"
-                  alt="Company 4"
+                  src="https://placehold.co/200x80/03534c/CDEA68?text=RIT"
+                  alt="RIT"
                   className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80?text=COMPANY+5"
-                  alt="Company 5"
+                  src="https://placehold.co/200x80/03534c/CDEA68?text=CAREEM"
+                  alt="Careem"
                   className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
                 />
               </div>
