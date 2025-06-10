@@ -72,14 +72,14 @@ const Navbar = () => {
                   href={item.href}
                   onClick={closeMenu}
                   className="relative text-lg font-medium hover:text-gray-600 transition-colors group"
-                  whileHover={{ color: "#4B5563" }}
+                  whileHover={{ color: "#03534c" }}
                   whileTap={{ scale: 0.95 }}
                 >
                   {item.name}
                   {/* Top border animation */}
-                  <span className="absolute top-0 left-0 w-0 h-[3px] bg-[#262525] transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute top-0 left-0 w-0 h-[1px] bg-[#03534c] transition-all duration-300 group-hover:w-full"></span>
                   {/* Bottom border animation */}
-                  <span className="absolute bottom-0 right-0 w-0 h-[3px] bg-[#262525] transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute bottom-0 right-0 w-0 h-[1px] bg-[#03534c] transition-all duration-300 group-hover:w-full"></span>
                 </motion.a>
               ))}
             </div>
@@ -88,12 +88,12 @@ const Navbar = () => {
             {isMenuOpen ? (
               <X
                 onClick={toggleMenu}
-                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-black lg:hidden"
+                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-[#03534c] lg:hidden"
               />
             ) : (
               <AlignJustify
                 onClick={toggleMenu}
-                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-black lg:hidden"
+                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-[#03534c] lg:hidden"
               />
             )}
           </motion.div>

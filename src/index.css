@@ -7,7 +7,7 @@
     --secondary: #252526;
     --bg: #babec8;
     --normaltext: #03534c;
-    --highlighttext: #CDEA68;
+    --highlighttext: #cdea68;
 
     /* State Colors */
     --success: #4caf50;
@@ -147,4 +147,38 @@ body {
   src: url("./assets/fonts/Hando-ThinOblique.otf") format("opentype");
   font-weight: 100;
   font-style: oblique;
+}
+
+/* Hide default cursor */
+* {
+  cursor: none !important;
+}
+
+/* Show default cursor for touch devices */
+@media (hover: none) and (pointer: coarse) {
+  * {
+    cursor: auto !important;
+  }
+}
+
+/* Ensure clickable elements are still clickable */
+a,
+button,
+input,
+select,
+textarea,
+[role="button"] {
+  cursor: none !important;
+}
+
+/* Show default cursor for touch devices on clickable elements */
+@media (hover: none) and (pointer: coarse) {
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  [role="button"] {
+    cursor: pointer !important;
+  }
 }

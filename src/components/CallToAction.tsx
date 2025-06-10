@@ -40,7 +40,7 @@ const CallToAction = () => {
 
   const buttonVariants = {
     hover: {
-      scale: 1.05,
+    //   scale: 1.05,
       transition: {
         duration: 0.2,
       },
@@ -121,7 +121,7 @@ const CallToAction = () => {
                   className="flex items-center gap-4"
                 >
                   <motion.div
-                    whileHover={{ scale: 1.2 }}
+                    // whileHover={{ scale: 1.2 }}
                     className="w-2 h-2 rounded-full bg-[#CDEA68]"
                   />
                   <p className="text-[#03534c]">{text}</p>
@@ -180,7 +180,7 @@ const CallToAction = () => {
                     <div className="w-full border-t border-[#CDEA68]" />
                   </motion.div>
                   <div className="relative flex justify-center text-sm">
-                    <span className="px-2 bg-[#03534c] text-[#CDEA68]">or</span>
+                    <span className="px-2 bg-[#03534c] text-[#CDEA68] text-lg rounded-md">or</span>
                   </div>
                 </motion.div>
 

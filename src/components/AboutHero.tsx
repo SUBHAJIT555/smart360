@@ -28,12 +28,12 @@ const AboutHero: React.FC<AboutHeroProps> = ({ title, subtitle }) => {
         style={{ y }}
       >
         <img
-          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1920&q=80"
+          src="https://images.pexels.com/photos/5011647/pexels-photo-5011647.jpeg"
           alt="Hero Background"
           className="w-full h-full object-cover"
         />
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70" />
+        <div className="absolute inset-0 " />
       </motion.div>
 
       {/* Content */}
