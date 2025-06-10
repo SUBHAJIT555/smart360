@@ -1,13 +1,12 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createBrowserRouter } from "react-router";
 import { MainLayout } from "../layouts/MainLayout";
 import Home from "../pages/Home";
 import AboutUs from "../pages/About";
 import Services from "../pages/Services";
 import Contact from "../pages/Contact";
-import TermsAndConditions from "../pages/TermsAndConditions"
-import PrivacyPolicy from "../pages/PrivacyPolicy"
-import CookiePolicy from "../pages/CookiePolicy"
-
+import TermsAndConditions from "../pages/TermsAndConditions";
+import PrivacyPolicy from "../pages/PrivacyPolicy";
+import CookiePolicy from "../pages/CookiePolicy";
 
 export const router = createBrowserRouter([
   {
@@ -23,29 +22,28 @@ export const router = createBrowserRouter([
         path: "services",
         element: <Services />,
       },
-      
 
       {
         path: "contact-us",
         element: <Contact />,
       },
-      
+
       {
         path: "*",
         element: <Home />,
       },
       {
-        path:"/terms-and-conditions",
+        path: "/terms-and-conditions",
         element: <TermsAndConditions />,
       },
       {
-        path:"/privacy-policy",
+        path: "/privacy-policy",
         element: <PrivacyPolicy />,
       },
       {
-        path:"/cookie-policy",
+        path: "/cookie-policy",
         element: <CookiePolicy />,
-      }
+      },
     ],
   },
 ]);

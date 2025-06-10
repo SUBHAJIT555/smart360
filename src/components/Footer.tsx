@@ -1,5 +1,5 @@
 import CustomButton from "./ui/CustomButton";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 const Footer = () => {
   return (
@@ -35,7 +35,7 @@ const Footer = () => {
                 </span>
               </li>
             </Link>
-            
+
             <Link to="/about-us">
               <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
                 <div className="relative">
