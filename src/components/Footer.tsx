@@ -1,4 +1,5 @@
 import CustomButton from "./ui/CustomButton";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -21,67 +22,81 @@ const Footer = () => {
         <div className="usefulLink w-full md:w-1/4">
           <h3 className="text-[#CDEA68] text-xl font-normal">Useful Links</h3>
           <ul className="text-[#babec8] text-lg font-thin mt-5">
-            <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
-              <div className="relative">
-                <span className="group-hover:translate-x-2 transition-transform duration-300">
-                  Home
+            <Link to="/">
+              <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
+                <div className="relative">
+                  <span className="group-hover:translate-x-2 transition-transform duration-300">
+                    Home
+                  </span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                </div>
+                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
+                  →
                 </span>
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
-              </div>
-              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
-                →
-              </span>
-            </li>
-            <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
-              <div className="relative">
-                <span className="group-hover:translate-x-2 transition-transform duration-300">
-                  About
+              </li>
+            </Link>
+            
+            <Link to="/about-us">
+              <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
+                <div className="relative">
+                  <span className="group-hover:translate-x-2 transition-transform duration-300">
+                    About
+                  </span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                </div>
+                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
+                  →
                 </span>
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
-              </div>
-              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
-                →
-              </span>
-            </li>
-            <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
-              <div className="relative">
-                <span className="group-hover:translate-x-2 transition-transform duration-300">
-                  Services
+              </li>
+            </Link>
+
+            <Link to="/services">
+              <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
+                <div className="relative">
+                  <span className="group-hover:translate-x-2 transition-transform duration-300">
+                    Services
+                  </span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                </div>
+                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
+                  →
                 </span>
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
-              </div>
-              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
-                →
-              </span>
-            </li>
-            <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
-              <div className="relative">
-                <span className="group-hover:translate-x-2 transition-transform duration-300">
-                  Contact
+              </li>
+            </Link>
+
+            <Link to="/contact-us">
+              <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
+                <div className="relative">
+                  <span className="group-hover:translate-x-2 transition-transform duration-300">
+                    Contact
+                  </span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                </div>
+                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
+                  →
                 </span>
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
-              </div>
-              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
-                →
-              </span>
-            </li>
+              </li>
+            </Link>
           </ul>
         </div>
         <div className="legals w-full md:w-1/4">
           <h3 className="text-[#CDEA68] text-xl font-normal">Legals </h3>
           <ul className="text-[#babec8] text-lg font-thin mt-5">
-            <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
-              <div className="relative">
-                <span className="group-hover:translate-x-2 transition-transform duration-300">
-                  Privacy Policy
+            <Link to="/privacy-policy">
+              <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
+                <div className="relative">
+                  <span className="group-hover:translate-x-2 transition-transform duration-300">
+                    Privacy Policy
+                  </span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                </div>
+                <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
+                  →
                 </span>
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
-              </div>
-              <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
-                →
-              </span>
-            </li>
-            <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
+              </li>
+            </Link>
+
+            <Link to="/cookie-policy"><li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
               <div className="relative">
                 <span className="group-hover:translate-x-2 transition-transform duration-300">
                   Cookie Policy
@@ -89,9 +104,12 @@ const Footer = () => {
                 <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
               </div>
               <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[#CDEA68]">
-                →
-              </span>
-            </li>
+                  →
+                </span>
+              </li>
+              </Link>
+
+            <Link to="/terms-and-conditions">
             <li className="group flex items-center gap-2 cursor-pointer relative hover:translate-x-1 transition-transform duration-300">
               <div className="relative">
                 <span className="group-hover:translate-x-2 transition-transform duration-300">
@@ -103,6 +121,8 @@ const Footer = () => {
                 →
               </span>
             </li>
+            </Link>
+            
           </ul>
         </div>
         <div className="socialMedia w-full md:w-1/4">

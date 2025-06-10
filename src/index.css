@@ -149,11 +149,7 @@ body {
   font-style: oblique;
 }
 
-/* Hide default cursor */
-* {
-  cursor: none !important;
-}
-
+/* Remove cursor-related CSS */
 /* Show default cursor for touch devices */
 @media (hover: none) and (pointer: coarse) {
   * {
@@ -168,7 +164,7 @@ input,
 select,
 textarea,
 [role="button"] {
-  cursor: none !important;
+  cursor: pointer !important;
 }
 
 /* Show default cursor for touch devices on clickable elements */

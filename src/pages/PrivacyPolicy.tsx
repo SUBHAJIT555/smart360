@@ -220,8 +220,8 @@ const PrivacyPolicy = () => {
           </motion.div>
         </div>
       </div>
-      <Footer />
-    </>
+      <Footer />   
+       </>
   );
 };
 
