@@ -4,6 +4,9 @@ import Home from "../pages/Home";
 import AboutUs from "../pages/About";
 import Services from "../pages/Services";
 import Contact from "../pages/Contact";
+import TermsAndConditions from "../pages/TermsAndConditions"
+import PrivacyPolicy from "../pages/PrivacyPolicy"
+import CookiePolicy from "../pages/CookiePolicy"
 
 
 export const router = createBrowserRouter([
@@ -31,6 +34,18 @@ export const router = createBrowserRouter([
         path: "*",
         element: <Home />,
       },
+      {
+        path:"/terms-and-conditions",
+        element: <TermsAndConditions />,
+      },
+      {
+        path:"/privacy-policy",
+        element: <PrivacyPolicy />,
+      },
+      {
+        path:"/cookie-policy",
+        element: <CookiePolicy />,
+      }
     ],
   },
 ]);
