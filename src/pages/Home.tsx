@@ -5,6 +5,7 @@ import MarqueText from "../components/MarqueText";
 import TestimonialSection from "../components/TestimonialSection";
 import Footer from "../components/Footer";
 import Faq from "../components/Faq";
+import CallToAction from "../components/CallToAction";
 
 
 const Home = () => {
@@ -15,6 +16,7 @@ const Home = () => {
       <ImageHover />
       <TestimonialSection />
       <Faq />
+      <CallToAction />
       <Footer />
     </div>
   );
