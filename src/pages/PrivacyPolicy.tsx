@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import Footer from "../components/Footer";
+import AboutHero from "../components/AboutHero";
 
 const PrivacyPolicy = () => {
   const fadeInUp = {
@@ -13,26 +14,12 @@ const PrivacyPolicy = () => {
 
   return (
     <>
+      <AboutHero
+        title="Privacy Policy"
+        subtitle="Your privacy matters to us. This policy outlines how we collect, use, and protect your personal information. We are committed to maintaining the trust and confidence of our visitors and clients while ensuring transparency in our data practices."
+        imageUrl="https://images.unsplash.com/photo-1483389127117-b6a2102724ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1548&q=80"
+      />
       <div className="relative">
-        <div
-          className="absolute w-full h-[60vh] bg-fixed bg-center bg-cover -z-10"
-          style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80')`,
-            backgroundAttachment: "fixed",
-          }}
-        />
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={fadeInUp}
-          className="h-[60vh] flex items-center"
-        >
-          <h1 className="text-6xl font-black tracking-tighter text-[#03534c] px-4">
-            Privacy Policy
-          </h1>
-        </motion.div>
-
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -190,29 +177,29 @@ const PrivacyPolicy = () => {
             className="flex flex-col gap-4"
           >
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#CDEA68]"></span>
-              <p className="text-lg text-[#03534c]">
+              <span className="w-2 h-2 rounded-full bg-[#0AA79A]"></span>
+              <p className="text-xl text-[#03534c] underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
                 We are committed to protecting your privacy and handling your
                 data with transparency and care.
               </p>
             </div>
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#CDEA68]"></span>
-              <p className="text-lg text-[#03534c]">
+              <span className="w-2 h-2 rounded-full bg-[#0AA79A]"></span>
+              <p className="text-xl text-[#03534c] underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
                 Your personal information is collected and processed in
                 accordance with applicable data protection laws.
               </p>
             </div>
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#CDEA68]"></span>
-              <p className="text-lg text-[#03534c]">
+              <span className="w-2 h-2 rounded-full bg-[#0AA79A]"></span>
+              <p className="text-xl text-[#03534c] underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
                 We regularly review and update our privacy practices to ensure
                 compliance with evolving regulations.
               </p>
             </div>
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#CDEA68]"></span>
-              <p className="text-lg text-[#03534c]">
+              <span className="w-2 h-2 rounded-full bg-[#0AA79A]"></span>
+              <p className="text-xl text-[#03534c] underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
                 For any privacy-related inquiries, please contact our data
                 protection officer.
               </p>
@@ -220,8 +207,8 @@ const PrivacyPolicy = () => {
           </motion.div>
         </div>
       </div>
-      <Footer />   
-       </>
+      <Footer />
+    </>
   );
 };
 

@@ -32,7 +32,7 @@ const Dot = styled.span<{ isHovered: boolean }>`
   width: ${(props) => (props.isHovered ? "32px" : "16px")};
   height: ${(props) => (props.isHovered ? "32px" : "16px")};
   border-radius: 50%;
-  background: #cdea68;
+  background: #AEF6C7;
   display: flex;
   align-items: center;
   justify-content: center;

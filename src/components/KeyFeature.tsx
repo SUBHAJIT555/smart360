@@ -21,31 +21,31 @@ const features: Feature[] = [
     title: "Smart Analytics",
     description:
       "Get real-time insights and analytics to make data-driven decisions. Our advanced algorithms help you understand patterns and trends.",
-    icon: <Sparkles className="h-6 w-6 text-[#CDEA68]" />,
+    icon: <Sparkles className="h-6 w-6 text-[#aef6c7]" />,
   },
   {
     title: "Seamless Integration",
     description:
       "Easily integrate with your existing tools and workflows. Our platform works harmoniously with your current tech stack.",
-    icon: <Puzzle className="h-6 w-6 text-[#CDEA68]" />,
+    icon: <Puzzle className="h-6 w-6 text-[#aef6c7]" />,
   },
   {
     title: "Automated Workflows",
     description:
       "Save time and reduce errors with our intelligent automation features. Let the system handle repetitive tasks while you focus on what matters.",
-    icon: <Zap className="h-6 w-6 text-[#CDEA68]" />,
+    icon: <Zap className="h-6 w-6 text-[#aef6c7]" />,
   },
   {
     title: "24/7 Support",
     description:
       "Our dedicated support team is always available to help you. Get assistance whenever you need it, day or night.",
-    icon: <Clock className="h-6 w-6 text-[#CDEA68]" />,
+    icon: <Clock className="h-6 w-6 text-[#aef6c7]" />,
   },
   {
     title: "Advanced Security",
     description:
       "Your data is protected with enterprise-grade security measures. We implement the latest security protocols to keep your information safe.",
-    icon: <Shield className="h-6 w-6 text-[#CDEA68]" />,
+    icon: <Shield className="h-6 w-6 text-[#aef6c7]" />,
   },
 ];
 
@@ -72,8 +72,8 @@ const KeyFeature = () => {
           <h3 className="text-2xl text-[#03534c] mb-8 font-medium">
             Powerful Features | Everything you need to succeed
           </h3>
-          <div className="w-full h-[1px] bg-[#CDEA68] mb-8"></div>
-          <p className="text-[#03534c] max-w-2xl mx-auto text-lg leading-relaxed">
+          <div className="w-full h-[1px] bg-[#0AA79A] mb-8"></div>
+          <p className="text-[#03534c] max-w-2xl mx-auto text-xl leading-relaxed">
             Our platform combines cutting-edge technology with intuitive design
             to provide you with the tools you need to excel in your business.
           </p>
@@ -98,14 +98,14 @@ const KeyFeature = () => {
                   </div>
                   <h4 className="text-xl font-semibold text-[#03534c] relative  group-hover:text-shadow-lg transition-colors duration-300">
                     {feature.title}
-                    <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                    <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#03534c] group-hover:w-full transition-all duration-300"></span>
                   </h4>
                 </div>
-                <div className="flex-shrink-0 ml-4 p-2 rounded-full bg-[#03534c] group-hover:bg-[#CDEA68] transition-colors duration-300">
+                <div className="flex-shrink-0 ml-4 p-2 rounded-full bg-[#03534c] group-hover:bg-[#aef6c7] transition-colors duration-300">
                   {expandedIndex === index ? (
-                    <Minus className="h-5 w-5 text-[#CDEA68] group-hover:text-[#03534c]" />
+                    <Minus className="h-5 w-5 text-[#aef6c7] group-hover:text-[#03534c]" />
                   ) : (
-                    <Plus className="h-5 w-5 text-[#CDEA68] group-hover:text-[#03534c]" />
+                    <Plus className="h-5 w-5 text-[#aef6c7] group-hover:text-[#03534c]" />
                   )}
                 </div>
               </button>

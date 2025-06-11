@@ -214,7 +214,7 @@ const ServiceDetails = () => {
                   variants={fadeInUp}
                 >
                   <service.icon className="w-12 h-12 text-[#03534c]" />
-                  <h3 className="text-4xl font-thin text-[#03534c] tracking-tighter underline underline-offset-5 decoration-1 decoration-[#CDEA68]">
+                  <h3 className="text-4xl font-thin text-[#03534c] tracking-tighter underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
                     {service.title}
                   </h3>
                 </motion.div>
@@ -234,17 +234,17 @@ const ServiceDetails = () => {
                   {service.points.map((point) => (
                     <motion.li
                       key={point}
-                      className="flex items-center text-xl underline underline-offset-5 decoration-1 decoration-[#CDEA68] text-[#03534c]"
+                      className="flex items-center text-xl underline underline-offset-5 decoration-1 decoration-[#0AA79A] text-[#03534c]"
                       variants={fadeInUp}
                     >
-                      <div className="h-2 w-2 rounded-full bg-[#CDEA68] mr-3"></div>
+                      <div className="h-2 w-2 rounded-full bg-[#0AA79A] mr-3"></div>
                       {point}
                     </motion.li>
                   ))}
                 </motion.ul>
                 <motion.div variants={fadeInUp}>
                   <CustomButton
-                    className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]! mt-4"
+                    className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! mt-4"
                     text="Get Started With Us"
                   />
                 </motion.div>
@@ -259,7 +259,7 @@ const ServiceDetails = () => {
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full rounded-xl border-2 border-[#CDEA68] object-cover"
+                    className="w-full h-full rounded-xl border-3 border-[#e1e1e1] object-cover"
                     onError={(e) => {
                       e.currentTarget.src =
                         "https://via.placeholder.com/800x450?text=Service+Image";

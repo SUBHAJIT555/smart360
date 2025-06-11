@@ -58,7 +58,7 @@ export default function ContactForm() {
       onSubmit={handleSubmit}
       className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-8"
     >
-      <p className="text-3xl sm:text-4xl md:text-5xl mb-8 sm:mb-15 text-[#03534c] font-thin tracking-tighter underline underline-offset-5 decoration-1 decoration-[#CDEA68]">
+      <p className="text-3xl sm:text-4xl md:text-5xl mb-8 sm:mb-15 text-[#03534c] font-thin tracking-tighter underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
         Fill the form below:
       </p>
       <div className="space-y-4 sm:space-y-6">
@@ -71,7 +71,7 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             placeholder="Enter your name*"
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-72 focus:outline-none focus:border-[#03534c] placeholder-gray-400"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-72 focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
           />
           <span>and I work with</span>
           <input
@@ -81,7 +81,7 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             placeholder="Company name type here*"
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-96 focus:outline-none focus:border-[#03534c] placeholder-gray-400"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-96 focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
           />
         </div>
         <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal tracking-tighter text-[#03534c] flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-x-4 gap-y-2">
@@ -93,7 +93,7 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             placeholder="Your goal type here*"
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-96 focus:outline-none focus:border-[#03534c] placeholder-gray-400"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-96 focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
           />
         </div>
         <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal tracking-tighter text-[#03534c] flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-x-4 gap-y-2">
@@ -103,8 +103,8 @@ export default function ContactForm() {
             onChange={(date: Date | null) =>
               setForm((prev) => ({ ...prev, date }))
             }
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-64 focus:outline-none focus:border-[#03534c] placeholder-gray-400"
-            calendarClassName="bg-[#CDEA68]! text-[#03534c]! font-thin! tracking-normal! text-base! border-2! border-[#03534c]! rounded-lg!"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-64 focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
+            calendarClassName="bg-[#0AA79A]! text-[#03534c]! font-thin! tracking-normal! text-base! border-2! border-[#0AA79A]! rounded-lg!"
             placeholderText="Select a date"
             dateFormat="dd/MM/yyyy"
           />
@@ -116,7 +116,7 @@ export default function ContactForm() {
             value={form.budget}
             onChange={handleChange}
             required
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-64 focus:outline-none focus:border-[#03534c] placeholder-gray-400"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-64 focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
           >
             <option value="" disabled>
               Select*
@@ -137,7 +137,7 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             placeholder="name@example.com"
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-96 focus:outline-none focus:border-[#03534c] placeholder-gray-400"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full sm:w-96 focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
           />
           <span>to start the conversation.</span>
         </div>
@@ -149,7 +149,7 @@ export default function ContactForm() {
             value={form.details}
             onChange={handleChange}
             placeholder="Product details type here..."
-            className="border-b border-[#03534c] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full focus:outline-none focus:border-[#03534c] placeholder-gray-400"
+            className="border-b border-[#0AA79A] text-xl sm:text-2xl tracking-normal bg-transparent px-2 py-1 w-full focus:outline-none focus:border-[#0AA79A] placeholder-gray-400"
           />
         </div>
         <div className="flex items-center mt-6 sm:mt-8">
@@ -165,7 +165,7 @@ export default function ContactForm() {
             I agree with the{" "}
             <a
               href="#"
-              className="underline underline-offset-2 decoration-1 decoration-[#CDEA68]"
+              className="underline underline-offset-2 decoration-1 decoration-[#0AA79A]"
             >
               Privacy Policy
             </a>
@@ -173,8 +173,8 @@ export default function ContactForm() {
         </div>
         <div className="flex justify-end mt-6 sm:mt-8">
           <CustomButton
-            className="h-[50px]  w-fit bg-[#03534c]! text-[#CDEA68]! text-lg sm:text-xl"
-            text="SEND INQUIRY"
+            className="h-[50px]  w-fit bg-[#03534c]! text-[#aef6c7]! text-lg sm:text-xl"
+            text="SEND YOUR INQUIRY"
           />
         </div>
       </div>

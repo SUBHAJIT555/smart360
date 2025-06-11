@@ -78,25 +78,25 @@ const VisionMission = () => {
               <motion.li
                 variants={itemVariants}
                 whileHover={{ x: 10 }}
-                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]"
+                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full mr-3"></span>
                 Empowering innovation through technology
               </motion.li>
               <motion.li
                 variants={itemVariants}
                 whileHover={{ x: 10 }}
-                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]"
+                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full mr-3"></span>
                 Creating sustainable solutions
               </motion.li>
               <motion.li
                 variants={itemVariants}
                 whileHover={{ x: 10 }}
-                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]"
+                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full mr-3"></span>
                 Fostering global collaboration
               </motion.li>
             </motion.ul>
@@ -112,7 +112,7 @@ const VisionMission = () => {
               <img
                 src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop"
                 alt="Our Vision"
-                className="w-full h-full rounded-xl border-2 border-[#CDEA68] object-cover"
+                className="w-full h-full rounded-xl border-2 border-[#aef6c7] object-cover"
               />
               <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
             </div>
@@ -153,25 +153,25 @@ const VisionMission = () => {
               <motion.li
                 variants={itemVariants}
                 whileHover={{ x: 10 }}
-                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]"
+                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full mr-3"></span>
                 Delivering exceptional value to our clients
               </motion.li>
               <motion.li
                 variants={itemVariants}
                 whileHover={{ x: 10 }}
-                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]"
+                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full mr-3"></span>
                 Maintaining the highest quality standards
               </motion.li>
               <motion.li
                 variants={itemVariants}
                 whileHover={{ x: 10 }}
-                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]"
+                className="flex items-center text-[#03534c] text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full mr-3"></span>
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full mr-3"></span>
                 Driving continuous improvement
               </motion.li>
             </motion.ul>
@@ -187,7 +187,7 @@ const VisionMission = () => {
               <img
                 src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
                 alt="Our Mission"
-                className="w-full h-full rounded-xl border-2 border-[#CDEA68] object-cover"
+                className="w-full h-full rounded-xl border-2 border-[#aef6c7] object-cover"
               />
               <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
             </div>

@@ -56,9 +56,7 @@ const ContactAddress = () => {
               <h3 className="text-2xl font-thin tracking-tighter text-[#03534c] mb-2">
                 Our Address :
               </h3>
-              <p className="text-lg text-[#03534c]">
-                Al Quoz 3, Dubai, UAE
-              </p>
+              <p className="text-lg text-[#03534c]">Al Quoz 3, Dubai, UAE</p>
             </div>
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
@@ -98,18 +96,18 @@ const ContactAddress = () => {
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <div className="flex items-center">
-                    <FaEnvelope className="mr-3 text-[#03534c] group-hover:text-[#CDEA68]" />
+                    <FaEnvelope className="mr-3 text-[#03534c] group-hover:text-[#0AA79A]" />
                     <span>info@company.com</span>
                   </div>
                   <div className="flex items-center">
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
                       →
                     </span>
-                    <span className="text-[#03534c] group-hover:text-[#CDEA68]">
+                    <span className="text-[#03534c] group-hover:text-[#0AA79A]">
                       mail
                     </span>
                   </div>
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
                 </motion.a>
                 <motion.a
                   variants={fadeInUp}
@@ -117,18 +115,18 @@ const ContactAddress = () => {
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <div className="flex items-center">
-                    <FaPhone className="mr-3 text-[#03534c] group-hover:text-[#CDEA68]" />
+                    <FaPhone className="mr-3 text-[#03534c] group-hover:text-[#0AA79A]" />
                     <span>+971 12 345 6789</span>
                   </div>
                   <div className="flex items-center">
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
                       →
                     </span>
-                    <span className="text-[#03534c] group-hover:text-[#CDEA68]">
+                    <span className="text-[#03534c] group-hover:text-[#0AA79A]">
                       call
                     </span>
                   </div>
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
                 </motion.a>
               </motion.div>
             </motion.div>
@@ -143,7 +141,8 @@ const ContactAddress = () => {
               >
                 <motion.a
                   variants={fadeInUp}
-                  href="#"
+                  href="https://www.linkedin.com/company/baharnaniadvertisingdubai/?originalSubdomain=ae"
+                  target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <span>LinkedIn</span>
@@ -151,15 +150,17 @@ const ContactAddress = () => {
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
                       →
                     </span>
-                    <span className="text-[#03534c] group-hover:text-[#CDEA68]">
+                    <span className="text-[#03534c] group-hover:text-[#0AA79A]">
                       in
                     </span>
                   </div>
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
                 </motion.a>
+
                 <motion.a
                   variants={fadeInUp}
-                  href="#"
+                  href="https://www.instagram.com/baharnaniadv/"
+                  target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <span>Instagram</span>
@@ -167,16 +168,17 @@ const ContactAddress = () => {
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
                       →
                     </span>
-                    <span className="text-[#03534c] group-hover:text-[#CDEA68]">
+                    <span className="text-[#03534c] group-hover:text-[#0AA79A]">
                       ig
                     </span>
                   </div>
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
                 </motion.a>
 
                 <motion.a
                   variants={fadeInUp}
-                  href="#"
+                  href="https://www.facebook.com/BAHARNANIADV"
+                  target="_blank"
                   className="group relative text-[#03534c] text-xl  transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <span>Facebook</span>
@@ -184,11 +186,11 @@ const ContactAddress = () => {
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
                       →
                     </span>
-                    <span className="text-[#03534c] group-hover:text-[#CDEA68]">
+                    <span className="text-[#03534c] group-hover:text-[#0AA79A]">
                       fb
                     </span>
                   </div>
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#CDEA68] group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
                 </motion.a>
               </motion.div>
             </motion.div>
@@ -200,7 +202,7 @@ const ContactAddress = () => {
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8, ease: "easeInOut" }}
-        className="w-full h-[1px] bg-[#CDEA68] my-20 origin-left"
+        className="w-full h-[1px] bg-[#0AA79A] my-20 origin-left"
       />
     </div>
   );

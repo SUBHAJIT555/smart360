@@ -87,7 +87,7 @@ const CallToAction = () => {
             whileInView={{ width: "100%" }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="w-full h-[1px] bg-[#CDEA68] mb-8"
+            className="w-full h-[1px] bg-[#0AA79A] mb-8"
           />
         </motion.div>
 
@@ -122,9 +122,9 @@ const CallToAction = () => {
                 >
                   <motion.div
                     // whileHover={{ scale: 1.2 }}
-                    className="w-2 h-2 rounded-full bg-[#CDEA68]"
+                    className="w-2 h-2 rounded-full bg-[#0AA79A]"
                   />
-                  <p className="text-[#03534c]">{text}</p>
+                  <p className="text-[#03534c] text-xl underline underline-offset-4 decoration-1 decoration-[#0AA79A]">{text}</p>
                 </motion.div>
               ))}
             </motion.div>
@@ -164,7 +164,7 @@ const CallToAction = () => {
                   whileTap="tap"
                 >
                   <CustomButton
-                    className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]!"
+                    className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
                     text="Give Us a Call"
                   />
                 </motion.div>
@@ -177,10 +177,10 @@ const CallToAction = () => {
                     transition={{ duration: 0.6, delay: 0.6 }}
                     className="absolute inset-0 flex items-center"
                   >
-                    <div className="w-full border-t border-[#CDEA68]" />
+                    <div className="w-full border-t border-[#0AA79A]" />
                   </motion.div>
                   <div className="relative flex justify-center text-sm">
-                    <span className="px-2 bg-[#03534c] text-[#CDEA68] text-lg rounded-md">or</span>
+                    <span className="px-2 bg-[#03534c] text-[#AEF6C7] text-lg rounded-md">or</span>
                   </div>
                 </motion.div>
 
@@ -190,7 +190,7 @@ const CallToAction = () => {
                   whileTap="tap"
                 >
                   <CustomButton
-                    className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]!"
+                    className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
                     text="Get Started With Us"
                   />
                 </motion.div>

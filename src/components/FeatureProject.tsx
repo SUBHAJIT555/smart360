@@ -8,9 +8,8 @@ const FeatureProject = () => {
         <h3 className="text-4xl md:text-6xl font-thin tracking-tighter text-[#03534c]">
           Featured Projects
         </h3>
-        <p className="text-2xl font-thin text-[#03534c] mt-5">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
-          temporibus? Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, temporibus? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis consequuntur ullam illum possimus neque suscipit delectus. Deserunt dignissimos dolorem hic?
+        <p className="text-3xl font-thin text-[#03534c] mt-5">
+          Explore our showcase of innovative design solutions, from eye-catching print materials to impactful marketing campaigns. Each project demonstrates our commitment to creativity, quality, and delivering results that exceed expectations. See how we've helped businesses transform their ideas into compelling visual stories.
         </p>
       </div>
       <div className="px-5 md:px-15">
@@ -31,7 +30,7 @@ const FeatureProject = () => {
               />
               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <motion.h2
-                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#CDEA68] tracking-tighter text-center"
+                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#aef6c7] tracking-tighter text-center"
                 initial={{ y: 100, opacity: 0 }}
                 whileHover={{ y: 0, opacity: 1 }}
                 transition={{
@@ -63,7 +62,7 @@ const FeatureProject = () => {
               />
               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <motion.h2
-                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#CDEA68] tracking-tighter text-center"
+                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#aef6c7] tracking-tighter text-center"
                 initial={{ y: 100, opacity: 0 }}
                 whileHover={{ y: 0, opacity: 1 }}
                 transition={{
@@ -99,7 +98,7 @@ const FeatureProject = () => {
               />
               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <motion.h2
-                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#CDEA68] tracking-tighter text-center"
+                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#aef6c7] tracking-tighter text-center"
                 initial={{ y: 100, opacity: 0 }}
                 whileHover={{ y: 0, opacity: 1 }}
                 transition={{
@@ -131,7 +130,7 @@ const FeatureProject = () => {
               />
               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <motion.h2
-                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#CDEA68] tracking-tighter text-center"
+                className="absolute inset-0 flex items-center justify-center text-4xl md:text-6xl font-normal text-[#aef6c7] tracking-tighter text-center"
                 initial={{ y: 100, opacity: 0 }}
                 whileHover={{ y: 0, opacity: 1 }}
                 transition={{
@@ -150,8 +149,8 @@ const FeatureProject = () => {
       </div>
       <div className="w-full flex justify-center items-center mt-10">
         <CustomButton
-          className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]!"
-          text="Contact Us Now"
+          className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
+          text="Contact Us Now For More Details"
         />
       </div>
     </div>

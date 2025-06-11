@@ -72,14 +72,14 @@ const ServiceBrief = ({
   // Map of icons for different types of points
   const getIconForPoint = (index: number) => {
     const icons = [
-      <Sparkles className="h-5 w-5 text-[#CDEA68]" />,
-      <Zap className="h-5 w-5 text-[#CDEA68]" />,
-      <Shield className="h-5 w-5 text-[#CDEA68]" />,
-      <Clock className="h-5 w-5 text-[#CDEA68]" />,
-      <Puzzle className="h-5 w-5 text-[#CDEA68]" />,
-      <Lightbulb className="h-5 w-5 text-[#CDEA68]" />,
-      <Target className="h-5 w-5 text-[#CDEA68]" />,
-      <Rocket className="h-5 w-5 text-[#CDEA68]" />,
+      <Sparkles className="h-5 w-5 text-[#aef6c7]" />,
+      <Zap className="h-5 w-5 text-[#aef6c7]" />,
+      <Shield className="h-5 w-5 text-[#aef6c7]" />,
+      <Clock className="h-5 w-5 text-[#aef6c7]" />,
+      <Puzzle className="h-5 w-5 text-[#aef6c7]" />,
+      <Lightbulb className="h-5 w-5 text-[#aef6c7]" />,
+      <Target className="h-5 w-5 text-[#aef6c7]" />,
+      <Rocket className="h-5 w-5 text-[#aef6c7]" />,
     ];
     return icons[index % icons.length];
   };
@@ -129,7 +129,7 @@ const ServiceBrief = ({
                 <div className="flex-shrink-0 p-1 rounded-full bg-[#03534c]">
                   {getIconForPoint(index)}
                 </div>
-                <span className="text-[#03534c] text-xl underline underline-offset-5 decoration-1 decoration-[#CDEA68]">
+                <span className="text-[#03534c] text-xl underline underline-offset-5 decoration-1 decoration-[#0AA79A]">
                   {point}
                 </span>
               </motion.li>
@@ -138,7 +138,7 @@ const ServiceBrief = ({
 
           <motion.div variants={itemVariants}>
             <CustomButton
-              className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]!"
+              className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
               text="Contact Us Now "
             />
           </motion.div>

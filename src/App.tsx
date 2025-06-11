@@ -7,6 +7,8 @@ import Contact from "./pages/Contact";
 import TermsAndConditions from "./pages/TermsAndConditions";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import CookiePolicy from "./pages/CookiePolicy";
+import ScrollToTop from "./components/ScrollToTop";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 function App() {
   return (
@@ -27,6 +29,8 @@ function App() {
             <Route path="/cookie-policy" element={<CookiePolicy />} />
           </Routes>
         </main>
+        <ScrollToTop />
+        <WhatsAppButton />
       </div>
     </Router>
   );

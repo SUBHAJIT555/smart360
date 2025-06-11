@@ -5,9 +5,14 @@ import CustomButton from "./ui/CustomButton";
 interface AboutHeroProps {
   title: string;
   subtitle: string;
+  imageUrl?: string;
 }
 
-const AboutHero: React.FC<AboutHeroProps> = ({ title, subtitle }) => {
+const AboutHero: React.FC<AboutHeroProps> = ({
+  title,
+  subtitle,
+  imageUrl = "https://images.pexels.com/photos/5011647/pexels-photo-5011647.jpeg",
+}) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -20,7 +25,7 @@ const AboutHero: React.FC<AboutHeroProps> = ({ title, subtitle }) => {
   return (
     <div
       ref={containerRef}
-      className="relative h-screen w-full overflow-hidden"
+      className="relative h-screen w-full overflow-hidden" 
     >
       {/* Background Image with Parallax */}
       <motion.div
@@ -28,12 +33,12 @@ const AboutHero: React.FC<AboutHeroProps> = ({ title, subtitle }) => {
         style={{ y }}
       >
         <img
-          src="https://images.pexels.com/photos/5011647/pexels-photo-5011647.jpeg"
+          src={imageUrl}
           alt="Hero Background"
           className="w-full h-full object-cover"
         />
-        {/* Gradient Overlay */}
-        <div className="absolute inset-0 " />
+        {/* Enhanced Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70" />
       </motion.div>
 
       {/* Content */}
@@ -41,51 +46,66 @@ const AboutHero: React.FC<AboutHeroProps> = ({ title, subtitle }) => {
         className="relative h-full flex items-center justify-center text-center px-4"
         style={{ opacity }}
       >
-        <div className="max-w-4xl">
-          <motion.h1
-            className="text-6xl tracking-tighter md:text-7xl font-bold text-[#CDEA68]  mb-6"
+        <div className="max-w-4xl space-y-8">
+          <motion.div
+            className="space-y-4"
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8 }}
           >
-            {title}
-          </motion.h1>
+            <h1 className="text-5xl md:text-7xl font-bold text-[#aef6c7] leading-tight tracking-tight">
+              {title}
+            </h1>
+            <div className="w-24 h-1 bg-[#aef6c7] mx-auto rounded-full" />
+          </motion.div>
+
           <motion.p
-            className="text-xl md:text-2xl text-[#252626] font-medium bg-[#CDEA68]/50 p-4 rounded-lg"
+            className="text-lg md:text-xl text-[#aef6c7] font-light max-w-2xl mx-auto leading-relaxed"
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             {subtitle}
           </motion.p>
-          <div className="flex justify-center">
+
+          <motion.div
+            className="flex justify-center"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+          >
             <CustomButton
-              className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]! mt-6"
+              className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
               text="Get Started With Us"
             />
-          </div>
+          </motion.div>
         </div>
       </motion.div>
 
-      {/* Scroll Indicator */}
+      {/* Enhanced Scroll Indicator */}
       <motion.div
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+        className="absolute bottom-12 left-1/2 transform -translate-x-1/2"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1 }}
       >
-        <div className="w-6 h-10 border-2 border-[#CDEA68] rounded-full flex justify-center">
-          <motion.div
-            className="w-1 h-3 bg-[#CDEA68] rounded-full mt-2"
-            animate={{
-              y: [0, 12, 0],
-            }}
-            transition={{
-              duration: 1.5,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-          />
+        <div className="flex flex-col items-center space-y-2">
+          <span className="text-sm text-[#aef6c7] font-light tracking-wider">
+            SCROLL
+          </span>
+          <div className="w-6 h-10 border-2 border-[#aef6c7]/30 rounded-full flex justify-center">
+            <motion.div
+              className="w-1 h-3 bg-[#aef6c7] rounded-full mt-2"
+              animate={{
+                y: [0, 12, 0],
+              }}
+              transition={{
+                duration: 1.5,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+            />
+          </div>
         </div>
       </motion.div>
     </div>

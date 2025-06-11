@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
+import { IoChevronDown } from "react-icons/io5";
 
 const Faq = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -55,7 +56,7 @@ const Faq = () => {
             initial={false}
           >
             <div className="flex items-center justify-between mb-3">
-              <h3 className="text-[#03534c] text-2xl font-bold">
+              <h3 className="text-[#03534c] text-2xl font-normal">
                 {item.question}
               </h3>
               <motion.div
@@ -63,7 +64,7 @@ const Faq = () => {
                 transition={{ duration: 0.3 }}
                 className="text-[#03534c] text-2xl"
               >
-                ▼
+                <IoChevronDown />
               </motion.div>
             </div>
             <AnimatePresence>

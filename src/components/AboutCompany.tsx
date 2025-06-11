@@ -68,7 +68,7 @@ const AboutCompany = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-4xl md:text-6xl font-thin tracking-tighter underline underline-offset-10 decoration-1 decoration-[#CDEA68] text-[#03534c] mb-6"
+            className="text-4xl md:text-6xl font-thin tracking-tighter underline underline-offset-10 decoration-1 decoration-[#0AA79A] text-[#03534c] mb-6"
           >
             About Smart360
           </motion.h1>
@@ -76,7 +76,7 @@ const AboutCompany = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="text-xl md:text-2xl text-[#03534c]/80 font-normal mb-8"
+            className="text-xl md:text-2xl text-[#03534c] font-normal mb-8"
           >
             Transforming Ideas into Digital Excellence
           </motion.h2>
@@ -86,7 +86,7 @@ const AboutCompany = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="max-w-3xl mx-auto"
           >
-            <p className="text-zinc-700 text-lg leading-relaxed mb-6">
+            <p className="text-[#03534c] text-xl leading-relaxed mb-6">
               We are a full-service digital agency dedicated to helping
               businesses thrive in the digital landscape. With our comprehensive
               suite of services and innovative approach, we create solutions
@@ -99,8 +99,8 @@ const AboutCompany = () => {
                 transition={{ duration: 0.5, delay: 0.5 }}
                 className="flex items-center gap-2"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full"></span>
-                <span className="text-[#03534c] font-normal text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]">
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full"></span>
+                <span className="text-[#03534c] font-normal text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]">
                   Innovative digital solutions tailored to your needs
                 </span>
               </motion.li>
@@ -110,8 +110,8 @@ const AboutCompany = () => {
                 transition={{ duration: 0.5, delay: 0.6 }}
                 className="flex items-center gap-2"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full"></span>
-                <span className="text-[#03534c] font-normal text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]">
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full"></span>
+                <span className="text-[#03534c] font-normal text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]">
                   Expert team of professionals
                 </span>
               </motion.li>
@@ -121,8 +121,8 @@ const AboutCompany = () => {
                 transition={{ duration: 0.5, delay: 0.7 }}
                 className="flex items-center gap-2"
               >
-                <span className="w-2 h-2 bg-[#CDEA68] rounded-full"></span>
-                <span className="text-[#03534c] font-normal text-xl underline underline-offset-10 decoration-1 decoration-[#CDEA68]">
+                <span className="w-2 h-2 bg-[#0AA79A] rounded-full"></span>
+                <span className="text-[#03534c] font-normal text-xl underline underline-offset-10 decoration-1 decoration-[#0AA79A]">
                   Proven track record of success
                 </span>
               </motion.li>
@@ -140,7 +140,7 @@ const AboutCompany = () => {
               viewport={{ once: true }}
               className=" border-2 border-[#03534c]  rounded-2xl overflow-hidden "
             >
-              <div className="h-48 w-full border-b-1  border-[#CDEA68] relative">
+              <div className="h-48 w-full border-b-1  border-[#03534c] relative">
                 <img
                   src={service.image}
                   alt={service.title}
@@ -150,12 +150,12 @@ const AboutCompany = () => {
               </div>
               <div className="p-6">
                 <div className="flex items-center mb-4">
-                  <service.icon className="h-8 w-8 text-[#CDEA68] bg-[#03534c] rounded-full p-1 mr-3" />
-                  <h3 className="text-xl font-semibold text-[#03534c] underline underline-offset-10 decoration-1 decoration-[#CDEA68]">
+                  <service.icon className="h-8 w-8 text-[#aef6c7] bg-[#03534c] rounded-full p-1 mr-3"/>
+                  <h3 className="text-xl font-semibold text-[#03534c] underline underline-offset-10 decoration-1 decoration-[#0AA79A]">
                     {service.title}
                   </h3>
                 </div>
-                <p className="text-zinc-600">{service.description}</p>
+                <p className="text-[#03534c] text-2xl font-normal">{service.description}</p>
               </div>
             </motion.div>
           ))}

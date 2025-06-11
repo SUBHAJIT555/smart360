@@ -2,6 +2,14 @@ import { useRef, useEffect, useState } from "react";
 import gsap from "gsap";
 import CustomButton from "./ui/CustomButton";
 
+import heroVideo from "../assets/video/smart360 hero video.webm";
+
+import fab from "../assets/companyLogo/Logo-1.webp";
+import himalaya from "../assets/companyLogo/Logo-2.webp";
+import talabat from "../assets/companyLogo/Logo-3.webp";
+import rit from "../assets/companyLogo/Logo-4.webp";
+import careem from "../assets/companyLogo/Logo-5.webp";
+
 const HeroSection = () => {
   const containerRef = useRef<HTMLDivElement>(null);
   const eyeOpeningRef = useRef<HTMLSpanElement>(null);
@@ -48,48 +56,48 @@ const HeroSection = () => {
       <section className="h-screen flex items-center relative overflow-hidden">
         {/* Background video */}
         <video
-          src="https://videos.pexels.com/video-files/18069403/18069403-uhd_2560_1440_24fps.mp4" // Replace with your video URL
+          src={heroVideo} // Replace with your video URL
           autoPlay
           loop
           muted
           playsInline
-          className="absolute inset-0  w-full h-full object-cover z-0"
+          className="absolute inset-0 w-full h-full object-cover z-0 blur-sm"
         />
         {/* Optional: dark overlay for readability */}
-        <div className="absolute inset-0 z-10"></div>
+        <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/10 via-black/20 to-black/70"></div>
         {/* Foreground content */}
         <div
           ref={containerRef}
           className="pl-8 md:pl-24 pt-12 flex flex-col gap-2 flex-1 relative z-20"
         >
-          <h2 className="text-3xl font-thin tracking-tighter text-[#03534c]">
+          <h2 className="text-3xl font-thin tracking-tighter text-[#fff]">
             Welcome to Smart 360
           </h2>
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#CDEA68] tracking-tighter [-webkit-text-stroke:0.5px_#03534c]">
-            WE CREATE
+          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
+            WE CRAFT
           </h1>
           <div className="flex items-center -space-x-8 min-h-[6rem] w-full">
             <img
               ref={imageRef}
-              src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80"
-              alt="dummy"
-              className={`w-36 h-20 rounded-lg object-cover shadow-lg ${
+              src="https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=400"
+              alt="Creative team working together"
+              className={`w-34 h-18 rounded-lg object-cover shadow-lg ${
                 showImage ? "" : "opacity-0"
               }`}
             />
             <span
               ref={eyeOpeningRef}
-              className="text-[clamp(2.5rem,8vw,6rem)] left-10 font-black leading-none text-[#CDEA68] tracking-tighter whitespace-nowrap [-webkit-text-stroke:0.5px_#03534c]"
+              className="text-[clamp(2.5rem,8vw,6rem)] left-10 font-black leading-none text-[#fff] tracking-tight whitespace-nowrap "
               style={{ minWidth: "min-content" }}
             >
-              EYE-OPENING
+              IMMERSIVE
             </span>
           </div>
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#CDEA68] tracking-tighter [-webkit-text-stroke:0.5px_#03534c]">
-            PRESENTATIONS
+          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
+            EXPERIENCES
           </h1>
           <CustomButton
-            className="h-[50px] w-fit bg-[#03534c]! text-[#CDEA68]!"
+            className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
             text="Get Started With Us"
           />
         </div>
@@ -105,29 +113,29 @@ const HeroSection = () => {
             {[1, 2, 3, 4, 5].map((_, i) => (
               <div className="flex gap-16 items-center" key={i}>
                 <img
-                  src="https://placehold.co/200x80/03534c/CDEA68?text=FAB"
+                  src={fab}
                   alt="FAB"
-                  className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
+                  className="h-20 object-contain  transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80/03534c/CDEA68?text=HIMALAYA"
+                  src={himalaya}
                   alt="Himalaya"
-                  className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
+                  className="h-20 object-contain transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80/03534c/CDEA68?text=TALABAT"
+                  src={talabat}
                   alt="Talabat"
-                  className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
+                  className="h-20 object-contain transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80/03534c/CDEA68?text=RIT"
+                  src={rit}
                   alt="RIT"
-                  className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
+                  className="h-20 object-contain transition-opacity"
                 />
                 <img
-                  src="https://placehold.co/200x80/03534c/CDEA68?text=CAREEM"
+                  src={careem}
                   alt="Careem"
-                  className="h-12 object-contain opacity-60 hover:opacity-100 transition-opacity"
+                  className="h-20 object-contain transition-opacity"
                 />
               </div>
             ))}

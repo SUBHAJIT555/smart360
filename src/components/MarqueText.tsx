@@ -22,35 +22,33 @@ const MarqueText = () => {
           animate={{ x: [0, -1500] }}
           transition={{ repeat: Infinity, duration: 5, ease: "linear" }}
         >
-          <span className="text-[#babec8] font-bold text-[min(18vw)] tracking-tighter uppercase px-4 font-hando select-none leading-none underline underline-offset-10 decoration-1 decoration-zinc-500">
+          <span className="text-[#e1e1e1] font-bold text-[min(18vw)] tracking-tighter uppercase px-4 font-hando select-none leading-none underline underline-offset-10 decoration-1 decoration-zinc-500">
             WE ARE SMART 360 &nbsp; WE ARE SMART 360 &nbsp; WE ARE SMART 360
           </span>
         </motion.div>
-        <p className="text-[#CDEA68] text-5xl font-thin px-15 tracking-tighter  -mt-5">
+        <p className="text-[#AEF6C7] text-5xl font-thin px-15 tracking-tighter  -mt-5">
           About Our Company
         </p>
       </div>
-      <div className="relative w-full bg-[#CDEA68] rounded-t-3xl py-12 px-4 flex flex-col md:flex-row items-center gap-10 md:gap-20">
+      <div className="relative w-full bg-[#AEF6C7] rounded-t-3xl py-12 px-4 flex flex-col md:flex-row items-center gap-10 md:gap-20">
         {/* Text Content */}
         <div className="flex justify-center px-10">
-          <h2 className="text-3xl md:text-4xl font-thin text-zinc-900 mb-4">
-            <span className="font-bold text-zinc-400 text-shadow-2xs text-shadow-zinc-500">
-              At Smart 360
-            </span>
-            , we are dedicated to delivering comprehensive, end-to-end{" "}
-            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 text-shadow-2xs text-shadow-zinc-500">
+          <h2 className="text-3xl md:text-4xl font-thin text-[#03534c] mb-4">
+            <span className="font-bold text-[#03534c]">At Smart 360</span>, we
+            are dedicated to delivering comprehensive, end-to-end{" "}
+            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
               creative solutions
             </span>{" "}
             tailored to elevate your brand and business. Our expertise spans{" "}
-            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 text-shadow-2xs text-shadow-zinc-500">
+            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
               premium printing
             </span>{" "}
             services, innovative{" "}
-            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 text-shadow-2xs text-shadow-zinc-500">
+            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
               marketing campaigns
             </span>
             , and the creation of{" "}
-            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 text-shadow-2xs text-shadow-zinc-500">
+            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
               unique corporate and customized gift items
             </span>
             . Whether you need eye-catching promotional materials, strategic
@@ -64,7 +62,7 @@ const MarqueText = () => {
               <h2 className="text-5xl font-thin mt-15 text-[#03534c] tracking-tighter">
                 Our Services
               </h2>
-              <p className="text-[#03534c] text-2xl  tracking-tighter">
+              <p className="text-[#03534c] text-3xl font-normal  tracking-tighter">
                 We offer a wide range of services to help you achieve your
                 goals.
               </p>
