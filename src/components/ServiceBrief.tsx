@@ -3,14 +3,14 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import CustomButton from "./ui/CustomButton";
 import {
+  Calendar,
+  Gift,
+  Megaphone,
+  Gamepad2,
+  Video,
+  Code2,
   Sparkles,
   Zap,
-  Shield,
-  Clock,
-  Puzzle,
-  Lightbulb,
-  Target,
-  Rocket,
 } from "lucide-react";
 
 interface ServiceBriefProps {
@@ -72,14 +72,14 @@ const ServiceBrief = ({
   // Map of icons for different types of points
   const getIconForPoint = (index: number) => {
     const icons = [
-      <Sparkles className="h-5 w-5 text-[#aef6c7]" />,
-      <Zap className="h-5 w-5 text-[#aef6c7]" />,
-      <Shield className="h-5 w-5 text-[#aef6c7]" />,
-      <Clock className="h-5 w-5 text-[#aef6c7]" />,
-      <Puzzle className="h-5 w-5 text-[#aef6c7]" />,
-      <Lightbulb className="h-5 w-5 text-[#aef6c7]" />,
-      <Target className="h-5 w-5 text-[#aef6c7]" />,
-      <Rocket className="h-5 w-5 text-[#aef6c7]" />,
+      <Calendar className="h-5 w-5 text-[#aef6c7]" />, // Event Management
+      <Gift className="h-5 w-5 text-[#aef6c7]" />, // Corporate Gifts
+      <Megaphone className="h-5 w-5 text-[#aef6c7]" />, // Digital Marketing
+      <Gamepad2 className="h-5 w-5 text-[#aef6c7]" />, // Interactive Kiosk Games
+      <Video className="h-5 w-5 text-[#aef6c7]" />, // Audio-Video Support
+      <Code2 className="h-5 w-5 text-[#aef6c7]" />, // Web & Mobile Development
+      <Sparkles className="h-5 w-5 text-[#aef6c7]" />, // Fallback
+      <Zap className="h-5 w-5 text-[#aef6c7]" />, // Fallback
     ];
     return icons[index % icons.length];
   };

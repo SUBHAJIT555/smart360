@@ -5,6 +5,8 @@ import Footer from "../components/Footer";
 import CallToAction from "../components/CallToAction";
 import heroImage from "../assets/hero/serviceHero.webp";
 
+import servicebrief from "../assets/serviceImages/servicebrief.webp"
+
 const Services = () => {
   return (
     <div>
@@ -25,7 +27,7 @@ const Services = () => {
           "Professional Audio-Video Support for Events",
           "Custom Web & Mobile App Development Solutions",
         ]}
-        imageUrl="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+        imageUrl={servicebrief}
         emailAddress="contact@yourcompany.com"
       />
       <ServiceDetails />

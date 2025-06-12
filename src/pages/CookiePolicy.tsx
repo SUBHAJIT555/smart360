@@ -2,6 +2,8 @@ import { motion } from "framer-motion";
 import Footer from "../components/Footer";
 import AboutHero from "../components/AboutHero";
 
+import heroImage from "../assets/hero/CookiePolicyHero.webp";
+
 const CookiePolicy = () => {
   const fadeInUp = {
     hidden: { opacity: 0, y: 20 },
@@ -17,7 +19,7 @@ const CookiePolicy = () => {
       <AboutHero
         title="Cookie Policy"
         subtitle="This Cookie Policy explains how Smart 360 uses cookies and similar technologies to recognize you when you visit our website. It explains what these technologies are and why we use them, as well as your rights to control our use of them."
-        imageUrl="https://images.unsplash.com/photo-1483389127117-b6a2102724ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1548&q=80"
+        imageUrl={heroImage}
       />
       <div className="relative">
         <motion.div

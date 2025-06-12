@@ -2,6 +2,8 @@ import { motion } from "framer-motion";
 import Footer from "../components/Footer";
 import AboutHero from "../components/AboutHero";
 
+import heroImage from "../assets/hero/PrivacyPolicyHero.webp";
+
 const PrivacyPolicy = () => {
   const fadeInUp = {
     hidden: { opacity: 0, y: 20 },
@@ -17,7 +19,7 @@ const PrivacyPolicy = () => {
       <AboutHero
         title="Privacy Policy"
         subtitle="Your privacy matters to us. This policy outlines how we collect, use, and protect your personal information. We are committed to maintaining the trust and confidence of our visitors and clients while ensuring transparency in our data practices."
-        imageUrl="https://images.unsplash.com/photo-1483389127117-b6a2102724ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1548&q=80"
+        imageUrl={heroImage}
       />
       <div className="relative">
         <motion.div

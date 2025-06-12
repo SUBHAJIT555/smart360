@@ -12,6 +12,16 @@ import {
 import CustomButton from "./ui/CustomButton";
 import { motion } from "framer-motion";
 
+import premiumPrinting from "../assets/serviceImages/printing.webp";
+import marketCampaign from "../assets/serviceImages/marketCampaing.webp";
+import corporateGifts from "../assets/serviceImages/corporateGifts.webp";
+import creativeAgency from "../assets/serviceImages/creativeAgency.webp";
+import kioskGames from "../assets/serviceImages/KisosGames.webp";
+import eventManagement from "../assets/serviceImages/eventManagement.webp";
+import websiteDevelopment from "../assets/serviceImages/webDevelopment.webp";
+import appDevelopment from "../assets/serviceImages/appDevelopment.webp";
+import digitalMarketing from "../assets/serviceImages/digitalMarketing.webp";
+
 const fadeInUp = {
   hidden: { opacity: 0, y: 20 },
   visible: {
@@ -52,8 +62,7 @@ const services = [
       "Bulk printing discounts",
     ],
     icon: FaPrint,
-    image:
-      "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: premiumPrinting,
   },
   {
     title: "Market Campaign",
@@ -67,8 +76,7 @@ const services = [
       "Multi-channel approach",
     ],
     icon: FaChartLine,
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: marketCampaign,
   },
   {
     title: "Corporate Gifts",
@@ -82,8 +90,7 @@ const services = [
       "Bulk ordering",
     ],
     icon: FaGift,
-    image:
-      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: corporateGifts,
   },
   {
     title: "Creative Agency",
@@ -97,8 +104,7 @@ const services = [
       "Art direction",
     ],
     icon: FaPalette,
-    image:
-      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: creativeAgency,
   },
   {
     title: "Kiosk Games",
@@ -112,8 +118,7 @@ const services = [
       "Analytics integration",
     ],
     icon: FaGamepad,
-    image:
-      "https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: kioskGames,
   },
   {
     title: "Event Management",
@@ -127,8 +132,7 @@ const services = [
       "On-site coordination",
     ],
     icon: FaCalendarAlt,
-    image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: eventManagement,
   },
   {
     title: "Website Development",
@@ -142,8 +146,7 @@ const services = [
       "Security first",
     ],
     icon: FaGlobe,
-    image:
-      "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: websiteDevelopment,
   },
   {
     title: "App Development",
@@ -157,8 +160,7 @@ const services = [
       "App store optimization",
     ],
     icon: FaMobileAlt,
-    image:
-      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: appDevelopment,
   },
   {
     title: "Digital Marketing",
@@ -172,8 +174,7 @@ const services = [
       "Analytics & reporting",
     ],
     icon: FaBullhorn,
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: digitalMarketing,
   },
 ];
 

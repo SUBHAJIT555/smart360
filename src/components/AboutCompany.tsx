@@ -8,48 +8,49 @@ import {
 } from "@heroicons/react/24/outline";
 import { GamepadIcon } from "lucide-react";
 
+import creativeAgency from "../assets/aboutimages/CreativeAgency.webp";
+import eventManagement from "../assets/aboutimages/eventManagement.webp";
+import corporateGifts from "../assets/aboutimages/corporateGifts.webp";
+import digitalMarketing from "../assets/aboutimages/digitalAgencies.webp";
+import webAppDevelopment from "../assets/aboutimages/webAppDevelopment.webp";
+import kioskGames from "../assets/aboutimages/kioskGame.webp";
+
 const services = [
   {
     title: "Creative Agency",
     icon: LightBulbIcon,
-    description: "Innovative solutions and creative strategies for your brand",
-    image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&auto=format&fit=crop&q=60",
+    description: "Innovative solutions and creative strategies for your brand. We specialize in branding, design, and marketing campaigns that help businesses stand out in today's competitive market. Our team of creative experts works closely with you to bring your vision to life.",
+    image: creativeAgency,
   },
   {
     title: "Event Management",
     icon: CalendarIcon,
-    description: "Seamless event planning and execution",
-    image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&auto=format&fit=crop&q=60",
+    description: "Seamless event planning and execution. We handle everything from venue selection to catering, ensuring your event runs smoothly and exceeds expectations.",
+    image: eventManagement,
   },
   {
     title: "Corporate Gifts",
     icon: GiftIcon,
-    description: "Customized corporate gifting solutions",
-    image:
-      "https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=800&auto=format&fit=crop&q=60",
+    description: "Customized corporate gifting solutions. We offer a wide range of corporate gifts, from branded merchandise to personalized items, to show your appreciation to your clients and employees.",
+    image: corporateGifts,
   },
   {
     title: "Digital Marketing",
     icon: ChartBarIcon,
-    description: "Data-driven digital marketing strategies",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=60",
+    description: "Data-driven digital marketing strategies. We use the latest tools and techniques to help you reach your target audience and achieve your marketing goals.",
+    image: digitalMarketing,
   },
   {
     title: "Web & App Development",
     icon: CodeBracketIcon,
-    description: "Cutting-edge web and mobile applications",
-    image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&auto=format&fit=crop&q=60",
+    description: "Cutting-edge web and mobile applications. We develop custom web and mobile applications to help you achieve your business goals.",
+    image: webAppDevelopment,
   },
   {
     title: "Kiosk Games",
     icon: GamepadIcon,
-    description: "Kiosk games for your business",
-    image:
-      "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&auto=format&fit=crop&q=60",
+    description: "Kiosk games for your business. We develop custom kiosk games to help you engage your customers and increase your sales.",
+    image: kioskGames,
   },
 ];
 
@@ -140,7 +141,7 @@ const AboutCompany = () => {
               viewport={{ once: true }}
               className=" border-2 border-[#03534c]  rounded-2xl overflow-hidden "
             >
-              <div className="h-48 w-full border-b-1  border-[#03534c] relative">
+              <div className="h-60 w-full border-b-1  border-[#03534c] relative">
                 <img
                   src={service.image}
                   alt={service.title}
