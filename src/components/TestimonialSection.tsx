@@ -99,7 +99,7 @@ const TestimonialSection = () => {
           {testimonials.map((t, idx) => (
             <motion.div
               key={t.company}
-              className="grid grid-cols-[1fr_2.5fr_1fr] items-center py-8 border-b border-[#03534c] last:border-b-0 gap-4 md:grid-cols-2"
+              className="grid grid-cols-12 items-center py-8 border-b border-[#03534c] last:border-b-0 gap-4"
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
@@ -107,18 +107,26 @@ const TestimonialSection = () => {
               custom={idx}
             >
               {/* Company */}
-              <div className="col-span-3 md:col-span-2 lg:col-span-1 text-center lg:text-left">
+              <div
+                className={`lg:col-span-2 text-center ${
+                  idx === openIdx
+                    ? "md:text-center md:col-span-12 col-span-12 "
+                    : "md:text-left md:col-span-3 col-span-3"
+                }`}
+              >
                 <span className="underline text-lg">{t.company}</span>
               </div>
               {/* Reviewer and details */}
               <div
-                className={`col-span-[2fr] ${
-                  idx === openIdx ? "md:col-span-2" : "md:col-span-1"
-                } lg:col-span-1`}
+                className={` ${
+                  idx === openIdx
+                    ? "md:col-span-12 col-span-12"
+                    : "md:col-span-6 col-span-6"
+                } lg:col-span-8`}
               >
                 <div
-                  className={`font-medium text-lg ${
-                    idx === openIdx ? "md:text-2xl text-center" : "md:text-lg"
+                  className={`font-medium text-lg text-center ${
+                    idx === openIdx ? "md:text-2xl " : "md:text-lg"
                   }`}
                 >
                   {t.reviewer}
@@ -133,7 +141,7 @@ const TestimonialSection = () => {
                       variants={detailsVariants}
                       className="overflow-hidden"
                     >
-                      <div className="flex gap-8 flex-col-reverse lg:flex-row">
+                      <div className="flex gap-8 flex-col-reverse md:flex-row-reverse lg:flex-row justify-between items-center">
                         {/* Tags */}
                         <div className="flex flex-col gap-2 min-w-[220px]">
                           <span className="text-[#03534c] mb-2">Services:</span>
@@ -164,10 +172,10 @@ const TestimonialSection = () => {
               </div>
               {/* Read link */}
               <div
-                className={` col-span-[2fr] lg:col-span-1 ${
+                className={`lg:col-span-2 ${
                   idx === openIdx
-                    ? "md:col-span-2 text-center"
-                    : "md:col-span-1 text-right"
+                    ? "md:col-span-12 text-center col-span-12"
+                    : "md:col-span-3 text-right col-span-3"
                 }`}
               >
                 {t.read ? (
