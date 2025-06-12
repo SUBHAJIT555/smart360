@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import visionImage from "../assets/aboutimages/vision.webp"
+import misionImage from "../assets/aboutimages/mision.webp"
 
 const VisionMission = () => {
   const containerVariants = {
@@ -110,7 +112,7 @@ const VisionMission = () => {
             <div className="relative h-[400px] w-full">
               <div className="absolute top-2 left-2 w-full h-full bg-[#03534c] rounded-xl -z-10"></div>
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop"
+                src={visionImage}
                 alt="Our Vision"
                 className="w-full h-full rounded-xl border-2 border-[#aef6c7] object-cover"
               />
@@ -185,7 +187,7 @@ const VisionMission = () => {
             <div className="relative h-[400px] w-full">
               <div className="absolute top-2 right-2 w-full h-full bg-[#03534c]  rounded-xl -z-10"></div>
               <img
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop"
+                src={misionImage}
                 alt="Our Mission"
                 className="w-full h-full rounded-xl border-2 border-[#aef6c7] object-cover"
               />

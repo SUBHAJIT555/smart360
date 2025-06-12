@@ -1,13 +1,15 @@
 import AboutHero from "../components/AboutHero";
 import Footer from "../components/Footer";
 
+import heroImage from "../assets/hero/Terms&ConditionHero.webp";
+
 const TermsAndConditions = () => {
   return (
     <>
     <AboutHero
         title="Terms and Conditions"
         subtitle="By accessing and using our website, you agree to comply with and be bound by these terms and conditions. If you do not agree with these terms, please do not use our website."
-        imageUrl="https://images.unsplash.com/photo-1483389127117-b6a2102724ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1548&q=80"
+        imageUrl={heroImage}
       />
       <div className="relative">
         <div className="termsandcondition max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">

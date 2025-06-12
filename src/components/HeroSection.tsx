@@ -10,6 +10,8 @@ import talabat from "../assets/companyLogo/Logo-3.webp";
 import rit from "../assets/companyLogo/Logo-4.webp";
 import careem from "../assets/companyLogo/Logo-5.webp";
 
+import heroSmallImage from "../assets/hero/HeroSecSmallImage.webp"
+
 const HeroSection = () => {
   const containerRef = useRef<HTMLDivElement>(null);
   const eyeOpeningRef = useRef<HTMLSpanElement>(null);
@@ -79,7 +81,7 @@ const HeroSection = () => {
           <div className="flex items-center -space-x-8 min-h-[6rem] w-full">
             <img
               ref={imageRef}
-              src="https://images.pexels.com/photos/3183132/pexels-photo-3183132.jpeg?auto=compress&cs=tinysrgb&w=400"
+              src={heroSmallImage}
               alt="Creative team working together"
               className={`w-34 h-18 rounded-lg object-cover shadow-lg ${
                 showImage ? "" : "opacity-0"
@@ -87,7 +89,7 @@ const HeroSection = () => {
             />
             <span
               ref={eyeOpeningRef}
-              className="text-[clamp(2.5rem,8vw,6rem)] left-10 font-black leading-none text-[#fff] tracking-tight whitespace-nowrap "
+              className="text-[clamp(2.5rem,8vw,6rem)] left-10 font-black leading-none text-[#03534c] tracking-tight whitespace-nowrap [-webkit-text-stroke:0.5px_#e1e1e1]"
               style={{ minWidth: "min-content" }}
             >
               IMMERSIVE
