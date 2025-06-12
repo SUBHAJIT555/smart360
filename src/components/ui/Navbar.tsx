@@ -77,7 +77,7 @@ const Navbar = () => {
               {/* <Logo /> */}
             </div>
 
-            <div className="hidden lg:flex space-x-8">
+            <ul className="hidden lg:flex space-x-8 list-none">
               {menuItems.map((item, index) => (
                 <motion.li
                   className="relative text-xl text-[#fff]! font-medium hover:text-[#aef6c7]! transition-colors group"
@@ -93,7 +93,7 @@ const Navbar = () => {
                   </Link>
                 </motion.li>
               ))}
-            </div>
+            </ul>
 
             {/* Hamburger icon for mobile view */}
             {isMenuOpen ? (

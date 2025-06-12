@@ -39,11 +39,11 @@ const Faq = () => {
   ];
 
   return (
-    <div className="w-full px-15 py-10">
-      <h2 className="text-5xl font-thin mt-15 text-[#03534c] tracking-tighter">
+    <div className="w-full px-5 md:px-10 lg:px-15 py-10">
+      <h2 className="text-2xl md:text-4xl lg:text-6xl font-thin mt-15 text-[#03534c] tracking-tighter">
         Frequently Asked Questions
       </h2>
-      <p className="text-[#03534c] text-2xl tracking-tighter">
+      <p className="text-[#03534c] text-xl md:text-2xl tracking-tighter">
         We offer a wide range of services to help you achieve your goals.
       </p>
 
@@ -56,7 +56,7 @@ const Faq = () => {
             initial={false}
           >
             <div className="flex items-center justify-between mb-3">
-              <h3 className="text-[#03534c] text-2xl font-normal">
+              <h3 className="text-[#03534c] text-xl md:text-2xl font-normal">
                 {item.question}
               </h3>
               <motion.div
@@ -82,7 +82,7 @@ const Faq = () => {
                     animate={{ height: "auto", opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
-                    className="text-[#03534c] text-xl overflow-hidden"
+                    className="text-[#03534c] text-base md:text-xl overflow-hidden"
                   >
                     {item.answer}
                   </motion.p>

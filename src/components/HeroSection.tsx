@@ -32,7 +32,7 @@ const HeroSection = () => {
           onComplete: () => {
             // Animate 'EYE-OPENING' to the right
             gsap.to(eyeOpeningRef.current, {
-              x: 60,
+              x: 55,
               duration: 0.7,
               ease: "power3.inOut",
               onStart: () => setShowImage(true),
@@ -75,7 +75,7 @@ const HeroSection = () => {
           <h2 className="text-2xl md:text-3xl font-thin tracking-tighter text-[#fff]">
             Welcome to Smart 360
           </h2>
-          <h1 className="text-[clamp(1rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
+          <h1 className="text-3xl md:text-5xl lg:text-8xl font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
             WE CRAFT
           </h1>
           <div className="flex items-center -space-x-8 min-h-[3rem] md:min-h-[6rem] w-full">
@@ -89,13 +89,13 @@ const HeroSection = () => {
             />
             <span
               ref={eyeOpeningRef}
-              className="text-[clamp(1rem,8vw,6rem)] left-10 font-black leading-none text-[#03534c] tracking-tight whitespace-nowrap [-webkit-text-stroke:0.5px_#e1e1e1]"
+              className="text-3xl md:text-5xl lg:text-8xl left-10 font-black leading-none text-[#03534c] tracking-tight whitespace-nowrap [-webkit-text-stroke:0.5px_#e1e1e1]"
               style={{ minWidth: "min-content" }}
             >
               IMMERSIVE
             </span>
           </div>
-          <h1 className="text-[clamp(1rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
+          <h1 className="text-3xl md:text-5xl lg:text-8xl font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
             EXPERIENCES
           </h1>
           <CustomButton

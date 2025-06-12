@@ -92,7 +92,7 @@ const TestimonialSection = () => {
   return (
     <section className="py-12">
       <div className="w-full mx-auto px-5 md:px-10 lg:px-16">
-        <h2 className="text-6xl font-thin text-[#03534c] mb-8">
+        <h2 className="text-2xl md:text-4xl lg:text-6xl font-thin text-[#03534c] mb-8">
           Clients' reviews
         </h2>
         <div className="border-t border-b border-[#03534c]">
