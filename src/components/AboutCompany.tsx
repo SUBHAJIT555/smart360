@@ -11,7 +11,7 @@ import { GamepadIcon } from "lucide-react";
 import creativeAgency from "../assets/aboutimages/CreativeAgency.webp";
 import eventManagement from "../assets/aboutimages/eventManagement.webp";
 import corporateGifts from "../assets/aboutimages/corporateGifts.webp";
-import digitalMarketing from "../assets/aboutimages/digitalAgencies.webp";
+import digitalMarketing from "../assets/aboutimages/DigitalMarketing.webp";
 import webAppDevelopment from "../assets/aboutimages/webAppDevelopment.webp";
 import kioskGames from "../assets/aboutimages/kioskGame.webp";
 
