@@ -71,7 +71,7 @@ const Navbar = () => {
             }`}
           >
             <div className="mr-auto">
-              <h1 className="text-2xl md:text-4xl font-bold text-[#fff]">
+              <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#fff]">
                 Smart 360
               </h1>
               {/* <Logo /> */}
@@ -99,12 +99,12 @@ const Navbar = () => {
             {isMenuOpen ? (
               <X
                 onClick={toggleMenu}
-                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-[#03534c] lg:hidden"
+                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-[#e1e1e1] lg:hidden"
               />
             ) : (
               <AlignJustify
                 onClick={toggleMenu}
-                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-[#03534c] lg:hidden"
+                className="w-5 h-5 md:w-8 md:h-8 cursor-pointer text-[#e1e1e1] lg:hidden"
               />
             )}
           </motion.div>
@@ -115,8 +115,8 @@ const Navbar = () => {
         initial={{ y: "100vh" }}
         animate={isMenuOpen ? { y: "calc(100dvh - 110%)" } : { y: "100vh" }}
         transition={{ duration: 0.5, ease: "easeInOut" }}
-        className={`fixed bottom-0 left-0 right-0 z-30 bg-primary/70 backdrop-blur-md shadow-lg  rounded-t-4xl overflow-hidden`}
-        style={{ height: "calc(100dvh - 10dvh)" }}
+        className={`fixed bottom-0 left-0 right-0 z-30 bg-[#03534c]/20 backdrop-blur-md shadow-xl  rounded-t-3xl overflow-hidden border-t-1 border-[#aef6c7] border-l-1 border-r-1`}
+        style={{ height: "calc(100dvh - 15dvh)" }}
       >
         {/* Centered menu items */}
         <div className="h-full flex flex-col justify-center items-center">
