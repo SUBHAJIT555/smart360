@@ -3,6 +3,7 @@ import ServiceBrief from "../components/ServiceBrief";
 import ServiceDetails from "../components/ServiceDetails";
 import Footer from "../components/Footer";
 import CallToAction from "../components/CallToAction";
+import heroImage from "../assets/hero/serviceHero.webp";
 
 const Services = () => {
   return (
@@ -10,7 +11,7 @@ const Services = () => {
       <AboutHero
         title="Comprehensive Event & Digital Solutions"
         subtitle="From memorable event experiences to cutting-edge digital solutions, we offer end-to-end services that bring your vision to life. Our expertise spans event management, corporate gifting, digital marketing, creative design, interactive technologies, and development services."
-        imageUrl="https://elements-resized.envatousercontent.com/elements-preview-images/83798af1-948d-4688-88d8-4782b29eeb53?w=1370&cf_fit=scale-down&q=85&format=auto&s=04292e1e72ffefc7cd5bfe2430dc72ab8bab7f622d61ff8870ea8e6b9b3e3200"
+        imageUrl={heroImage}
       />
       <ServiceBrief
         heading="Full-Service Solutions Provider"
