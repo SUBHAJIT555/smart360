@@ -70,19 +70,19 @@ const Footer = () => {
                 </h3>
                 <ul className="text-[#e1e1e1] text-lg font-thin mt-5">
                   <Link
-                    to="https://www.facebook.com/BAHARNANIADV"
+                    to="/"
                     target="_blank"
                   >
                     <li className="footer-link">Facebook</li>
                   </Link>
                   <Link
-                    to="https://www.instagram.com/baharnaniadv/"
+                    to="/"
                     target="_blank"
                   >
                     <li className="footer-link">Instagram</li>
                   </Link>
                   <Link
-                    to="https://www.linkedin.com/company/baharnaniadvertisingdubai/?originalSubdomain=ae"
+                    to="/"
                     target="_blank"
                   >
                     <li className="footer-link">LinkedIn</li>

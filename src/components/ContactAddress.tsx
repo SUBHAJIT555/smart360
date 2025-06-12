@@ -67,7 +67,7 @@ const ContactAddress = () => {
             >
               {/* Replace this div with actual Google Maps iframe */}
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.5750949624386!2d55.229566615002946!3d25.162659783918825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69c4ae8eb43b%3A0x34670daac58a6f22!2sBaharnani%20Advertising%20LLC!5e0!3m2!1sen!2sae!4v1625147283456!5m2!1sen!2sae"
+                src="https://www.google.com/maps/place/Al+Quoz+-+Dubai/@25.1413021,55.2027404,13z/data=!3m1!4b1!4m6!3m5!1s0x3e5f6964885557e3:0xa70149067c1c3458!8m2!3d25.1300046!4d55.2325182!16s%2Fg%2F12cq1zckp?entry=ttu&g_ep=EgoyMDI1MDYwOS4xIKXMDSoASAFQAw%3D%3D"
                 width="100%"
                 height="100%"
                 style={{ border: "2px solid #03534c", borderRadius: "20px" }}
@@ -141,7 +141,7 @@ const ContactAddress = () => {
               >
                 <motion.a
                   variants={fadeInUp}
-                  href="https://www.linkedin.com/company/baharnaniadvertisingdubai/?originalSubdomain=ae"
+                  href="/"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
@@ -159,7 +159,7 @@ const ContactAddress = () => {
 
                 <motion.a
                   variants={fadeInUp}
-                  href="https://www.instagram.com/baharnaniadv/"
+                  href="/"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
@@ -177,7 +177,7 @@ const ContactAddress = () => {
 
                 <motion.a
                   variants={fadeInUp}
-                  href="https://www.facebook.com/BAHARNANIADV"
+                  href="/"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl  transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
