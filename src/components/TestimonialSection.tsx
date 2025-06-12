@@ -87,11 +87,11 @@ const detailsVariants = {
 };
 
 const TestimonialSection = () => {
-  const [openIdx, setOpenIdx] = useState<number | null>(1);
+  const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
     <section className="py-12">
-      <div className="w-full mx-auto px-16">
+      <div className="w-full mx-auto px-5 md:px-10 lg:px-16">
         <h2 className="text-6xl font-thin text-[#03534c] mb-8">
           Clients' reviews
         </h2>
@@ -99,7 +99,7 @@ const TestimonialSection = () => {
           {testimonials.map((t, idx) => (
             <motion.div
               key={t.company}
-              className="grid grid-cols-[1fr_2.5fr_1fr] items-center py-8 border-b border-[#03534c] last:border-b-0"
+              className="grid grid-cols-[1fr_2.5fr_1fr] items-center py-8 border-b border-[#03534c] last:border-b-0 gap-4 md:grid-cols-2"
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
@@ -107,12 +107,22 @@ const TestimonialSection = () => {
               custom={idx}
             >
               {/* Company */}
-              <div>
+              <div className="col-span-3 md:col-span-2 lg:col-span-1 text-center lg:text-left">
                 <span className="underline text-lg">{t.company}</span>
               </div>
               {/* Reviewer and details */}
-              <div>
-                <div className="font-medium text-lg">{t.reviewer}</div>
+              <div
+                className={`col-span-[2fr] ${
+                  idx === openIdx ? "md:col-span-2" : "md:col-span-1"
+                } lg:col-span-1`}
+              >
+                <div
+                  className={`font-medium text-lg ${
+                    idx === openIdx ? "md:text-2xl text-center" : "md:text-lg"
+                  }`}
+                >
+                  {t.reviewer}
+                </div>
                 <AnimatePresence initial={false}>
                   {openIdx === idx && t.details && (
                     <motion.div
@@ -123,12 +133,10 @@ const TestimonialSection = () => {
                       variants={detailsVariants}
                       className="overflow-hidden"
                     >
-                      <div className="flex gap-8">
+                      <div className="flex gap-8 flex-col-reverse lg:flex-row">
                         {/* Tags */}
                         <div className="flex flex-col gap-2 min-w-[220px]">
-                          <span className="text-[#03534c] mb-2">
-                            Services:
-                          </span>
+                          <span className="text-[#03534c] mb-2">Services:</span>
                           {t.details.tags.map((tag) => (
                             <span
                               key={tag}
@@ -155,7 +163,13 @@ const TestimonialSection = () => {
                 </AnimatePresence>
               </div>
               {/* Read link */}
-              <div className="text-right">
+              <div
+                className={` col-span-[2fr] lg:col-span-1 ${
+                  idx === openIdx
+                    ? "md:col-span-2 text-center"
+                    : "md:col-span-1 text-right"
+                }`}
+              >
                 {t.read ? (
                   <button
                     className="underline font-medium text-lg text-[#03534c] hover:text-[#03534c] transition"
