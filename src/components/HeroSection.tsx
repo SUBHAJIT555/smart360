@@ -10,7 +10,7 @@ import talabat from "../assets/companyLogo/Logo-3.webp";
 import rit from "../assets/companyLogo/Logo-4.webp";
 import careem from "../assets/companyLogo/Logo-5.webp";
 
-import heroSmallImage from "../assets/hero/HeroSecSmallImage.webp"
+import heroSmallImage from "../assets/hero/HeroSecSmallImage.webp";
 
 const HeroSection = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -72,30 +72,30 @@ const HeroSection = () => {
           ref={containerRef}
           className="pl-8 md:pl-24 pt-12 flex flex-col gap-2 flex-1 relative z-20"
         >
-          <h2 className="text-3xl font-thin tracking-tighter text-[#fff]">
+          <h2 className="text-2xl md:text-3xl font-thin tracking-tighter text-[#fff]">
             Welcome to Smart 360
           </h2>
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
+          <h1 className="text-[clamp(1rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
             WE CRAFT
           </h1>
-          <div className="flex items-center -space-x-8 min-h-[6rem] w-full">
+          <div className="flex items-center -space-x-8 min-h-[3rem] md:min-h-[6rem] w-full">
             <img
               ref={imageRef}
               src={heroSmallImage}
               alt="Creative team working together"
-              className={`w-34 h-18 rounded-lg object-cover shadow-lg ${
+              className={`w-24 h-12 md:w-34 md:h-18 rounded-lg object-cover shadow-lg  ${
                 showImage ? "" : "opacity-0"
               }`}
             />
             <span
               ref={eyeOpeningRef}
-              className="text-[clamp(2.5rem,8vw,6rem)] left-10 font-black leading-none text-[#03534c] tracking-tight whitespace-nowrap [-webkit-text-stroke:0.5px_#e1e1e1]"
+              className="text-[clamp(1rem,8vw,6rem)] left-10 font-black leading-none text-[#03534c] tracking-tight whitespace-nowrap [-webkit-text-stroke:0.5px_#e1e1e1]"
               style={{ minWidth: "min-content" }}
             >
               IMMERSIVE
             </span>
           </div>
-          <h1 className="text-[clamp(2.5rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
+          <h1 className="text-[clamp(1rem,8vw,6rem)] font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
             EXPERIENCES
           </h1>
           <CustomButton

@@ -3,6 +3,7 @@ import { X } from "lucide-react";
 // import Logo from "./Logo";
 import { motion, useScroll } from "framer-motion";
 import { useState, useEffect } from "react";
+import { Link } from "react-router";
 
 const Navbar = () => {
   const { scrollY } = useScroll();
@@ -10,6 +11,14 @@ const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isAtTop, setIsAtTop] = useState(true);
   const [isScrollingDown, setIsScrollingDown] = useState(false);
+
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "auto";
+    }
+  }, [isMenuOpen]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -62,7 +71,7 @@ const Navbar = () => {
             }`}
           >
             <div className="mr-auto">
-              <h1 className="text-4xl font-bold text-[#fff]">
+              <h1 className="text-2xl md:text-4xl font-bold text-[#fff]">
                 Smart 360
               </h1>
               {/* <Logo /> */}
@@ -70,20 +79,19 @@ const Navbar = () => {
 
             <div className="hidden lg:flex space-x-8">
               {menuItems.map((item, index) => (
-                <motion.a
-                  key={index}
-                  href={item.href}
-                  onClick={closeMenu}
+                <motion.li
                   className="relative text-xl text-[#fff]! font-medium hover:text-[#aef6c7]! transition-colors group"
                   whileHover={{ color: "#aef6c7" }}
                   whileTap={{ scale: 0.95 }}
                 >
-                  {item.name}
-                  {/* Top border animation */}
-                  <span className="absolute top-0 left-0 w-0 h-[1px] bg-[#aef6c7] transition-all duration-300 group-hover:w-full"></span>
-                  {/* Bottom border animation */}
-                  <span className="absolute bottom-0 right-0 w-0 h-[1px] bg-[#aef6c7] transition-all duration-300 group-hover:w-full"></span>
-                </motion.a>
+                  <Link to={item.href} key={index} onClick={closeMenu}>
+                    {item.name}
+                    {/* Top border animation */}
+                    <span className="absolute top-0 left-0 w-0 h-[1px] bg-[#aef6c7] transition-all duration-300 group-hover:w-full"></span>
+                    {/* Bottom border animation */}
+                    <span className="absolute bottom-0 right-0 w-0 h-[1px] bg-[#aef6c7] transition-all duration-300 group-hover:w-full"></span>
+                  </Link>
+                </motion.li>
               ))}
             </div>
 
@@ -123,13 +131,13 @@ const Navbar = () => {
                 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <a
-                  href={item.href}
+                <Link
+                  to={item.href}
                   onClick={closeMenu}
                   className="text-2xl text-white  font-medium hover:text-gray-600 transition-colors"
                 >
                   {item.name}
-                </a>
+                </Link>
               </motion.li>
             ))}
           </ul>
