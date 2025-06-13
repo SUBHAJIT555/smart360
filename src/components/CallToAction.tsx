@@ -166,7 +166,7 @@ const CallToAction = () => {
                   whileHover="hover"
                   whileTap="tap"
                 >
-                  <Link to="tel:+971504602632" target="_blank">
+                  <Link to="tel:+971551061045" target="_blank">
                     <CustomButton
                       className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
                       text="Give Us a Call"

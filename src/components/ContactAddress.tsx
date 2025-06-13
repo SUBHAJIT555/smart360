@@ -59,7 +59,7 @@ const ContactAddress = () => {
               <h3 className="text-2xl font-thin tracking-tighter text-[#03534c] mb-2">
                 Our Address :
               </h3>
-              <p className="text-lg text-[#03534c]">Al Quoz 3, Dubai, UAE</p>
+              <p className="text-lg text-[#03534c]"> Dubai, UAE</p>
             </div>
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
@@ -92,7 +92,7 @@ const ContactAddress = () => {
                     iconAnchor: [12, 41],
                   })}
                 >
-                  <Popup>Al Quoz 3, Dubai, UAE</Popup>
+                  <Popup>Dubai, UAE</Popup>
                 </Marker>
               </MapContainer>
             </motion.div>
@@ -131,13 +131,13 @@ const ContactAddress = () => {
                 </motion.a>
                 <motion.a
                   variants={fadeInUp}
-                  href="tel:+971504602632"
+                  href="tel:+971551061045"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <div className="flex items-center">
                     <FaPhone className="mr-3 text-[#03534c] group-hover:text-[#0AA79A]" />
-                    <span>+971 12 345 6789</span>
+                    <span>+971 55 106 1045</span>
                   </div>
                   <div className="flex items-center">
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
