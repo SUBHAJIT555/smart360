@@ -74,13 +74,10 @@ export default function ContactForm() {
       formData.append("details", data.details);
       formData.append("formType", "contact");
 
-      const response = await fetch(
-        `${import.meta.env.VITE_API_URL}/send-enquiry.php`,
-        {
-          method: "POST",
-          body: formData,
-        }
-      );
+      const response = await fetch(`send-enquiry.php`, {
+        method: "POST",
+        body: formData,
+      });
 
       const responseData = await response.json();
 

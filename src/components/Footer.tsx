@@ -25,7 +25,7 @@ const Footer = () => {
       formData.append("formType", "newsletter");
 
       const response = await fetch(
-        `${import.meta.env.VITE_API_URL}/send-enquiry.php`,
+        `send-enquiry.php`,
         {
           method: "POST",
           body: formData,
