@@ -1,8 +1,55 @@
 import CustomButton from "./ui/CustomButton";
 import { Link } from "react-router";
 import { motion } from "framer-motion";
+import { useForm, type FieldValues } from "react-hook-form";
+import { useState } from "react";
 
 const Footer = () => {
+  const [message, setMessage] = useState<string>("");
+  const {
+    register,
+    handleSubmit,
+    formState: { errors, isSubmitting },
+    reset,
+  } = useForm({
+    defaultValues: {
+      email: "",
+    },
+  });
+
+  const onSubmit = async (data: FieldValues) => {
+    try {
+      const formData = new FormData();
+      formData.append("email", data.email);
+      formData.append("formType", "newsletter");
+
+      const response = await fetch(
+        `${import.meta.env.VITE_API_URL}/send-enquiry.php`,
+        {
+          method: "POST",
+          body: formData,
+        }
+      );
+
+      const responseData = await response.json();
+
+      if (responseData.status === "error") {
+        throw new Error(responseData.message);
+      }
+
+      setMessage(responseData.message);
+
+      setTimeout(() => setMessage(""), 3000);
+
+      reset();
+    } catch (error) {
+      console.error(error);
+      if (error instanceof Error) {
+        setMessage(error.message);
+      }
+    }
+  };
+
   return (
     <>
       <footer className="w-full bg-[#03534c] rounded-t-3xl">
@@ -270,15 +317,30 @@ const Footer = () => {
                   Stay updated with our latest news, industry insights, and
                   exclusive offers.
                 </p>
-                <input
-                  type="email"
-                  placeholder="Enter Your Email"
-                  className="w-full mt-5 px-4 py-3 bg-transparent border border-[#aef6c7] rounded-lg text-[#e1e1e1] placeholder:text-[#aef6c7]/50 text-md focus:outline-none focus:border-[#e1e1e1] focus:ring-1 focus:ring-[#e1e1e1] hover:border-[#e1e1e1] transition-all duration-300 ease-in-out"
-                />
-                <CustomButton
-                  className="h-[50px] w-fit bg-transparent! border! border-[#aef6c7]! text-[#aef6c7]! mt-5"
-                  text="Subscribe Us"
-                />
+                <form onSubmit={handleSubmit(onSubmit)}>
+                  <input type="hidden" name="formType" value="newsletter" />
+                  <input
+                    type="email"
+                    required
+                    {...register("email")}
+                    placeholder="Enter Your Email"
+                    className="w-full mt-5 px-4 py-3 bg-transparent border border-[#aef6c7] rounded-lg text-[#e1e1e1] placeholder:text-[#aef6c7]/50 text-md focus:outline-none focus:border-[#e1e1e1] focus:ring-1 focus:ring-[#e1e1e1] hover:border-[#e1e1e1] transition-all duration-300 ease-in-out"
+                  />
+                  <CustomButton
+                    type="submit"
+                    className="h-[50px] w-fit bg-transparent! border! border-[#aef6c7]! text-[#aef6c7]! mt-5"
+                    text={isSubmitting ? "Submitting..." : "Subscribe Us"}
+                    disabled={isSubmitting}
+                  />
+                </form>
+                {message && (
+                  <p className="text-green-500 text-sm mt-2">{message}</p>
+                )}
+                {errors.email && (
+                  <p className="text-red-500 text-sm mt-2">
+                    {errors.email.message}
+                  </p>
+                )}
               </div>
             </div>
           </div>

@@ -1,10 +1,8 @@
-import React, { useState } from "react";
+import React, { useState, type ButtonHTMLAttributes } from "react";
 import styled from "styled-components";
 
-interface CustomButtonProps {
+interface CustomButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   text: string;
-  onClick?: () => void;
-  className?: string;
 }
 
 const Button = styled.button`
@@ -26,13 +24,18 @@ const Button = styled.button`
   &:hover {
     background: #e0e0e0;
   }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
 `;
 
 const Dot = styled.span<{ isHovered: boolean }>`
   width: ${(props) => (props.isHovered ? "32px" : "16px")};
   height: ${(props) => (props.isHovered ? "32px" : "16px")};
   border-radius: 50%;
-  background: #AEF6C7;
+  background: #aef6c7;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -63,6 +66,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
   text,
   onClick,
   className,
+  ...rest // accept all other native button props
 }) => {
   const [isHovered, setIsHovered] = useState(false);
 
@@ -74,6 +78,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
       onClick={onClick}
       aria-label={text}
       type="button"
+      {...rest} // pass remaining props to the button element
     >
       <Dot isHovered={isHovered}>
         <Arrow isVisible={isHovered}>&rarr;</Arrow>
