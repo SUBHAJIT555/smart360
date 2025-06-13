@@ -161,12 +161,12 @@ export default function ContactForm() {
             checked={form.privacy}
             onChange={handleChange}
             required
-            className="w-5 h-5 sm:w-6 sm:h-6 accent-[#CDEA68] border-2 border-[#03534c] transition"
+            className="w-5 h-5 sm:w-6 sm:h-6 accent-[#aef6c7] border-2 border-[#03534c]! transition"
           />
           <span className="text-base sm:text-xl text-[#03534c] ml-2">
             I agree with the{" "}
             <a
-              href="#"
+              href="/privacy-policy"
               className="underline underline-offset-2 decoration-1 decoration-[#0AA79A]"
             >
               Privacy Policy

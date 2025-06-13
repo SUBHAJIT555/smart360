@@ -1,6 +1,7 @@
 import CustomButton from "./ui/CustomButton";
 import { Link } from "react-router";
 import { motion } from "framer-motion";
+import smart360Icon from "../assets/companyLogo/Smart360.webp";
 
 const Footer = () => {
   return (
@@ -11,13 +12,18 @@ const Footer = () => {
             <div className="mt-8 grid grid-cols-2 gap-8 lg:mt-0 lg:grid-cols-6 lg:gap-y-16">
               {/* About */}
               <div className="col-span-2">
-                <div className="text-[#e1e1e1] text-4xl font-bold">
+                <div className="text-[#e1e1e1] text-4xl font-bold flex items-center gap-2">
+                  <img
+                    src={smart360Icon}
+                    alt="Smart360 Icon"
+                    className="w-15 h-15"
+                  />
                   SMART 360
                 </div>
                 <h3 className="text-[#aef6c7] text-xl font-thin underline underline-offset-4 decoration-[#aef6c7] decoration-1">
-                  Smart 360 Commercial Brokerage LLC
+                  Smart 360 Commercial Brokerage L.L.C.
                 </h3>
-                <p className="mt-4 text-[#e1e1e1] text-md font-normal leading-none">
+                <p className="mt-4 text-[#e1e1e1] text-md font-normal leading-none max-w-sm">
                   Smart 360 is your creative and digital solutions partner. We
                   offer brand identity, digital marketing, web development,
                   printing, and event services to help businesses thrive. Our
@@ -289,8 +295,11 @@ const Footer = () => {
           {/* Bottom Bar */}
           <div className="w-full flex justify-center items-center py-5 px-10">
             <p className="text-[#e1e1e1] text-md leading-none text-center">
-              &copy; {new Date().getFullYear()} Smart 360 Commercial Brokerage
-              LLC. All rights reserved.&nbsp; Developed by:&nbsp;
+              &copy; {new Date().getFullYear()}{" "}
+              <a href="https://www.smartthree60.com">
+                Smart 360 Commercial Brokerage LLC.
+              </a>{" "}
+              All rights reserved.&nbsp; Developed by:&nbsp;
               <a
                 href="https://www.codecobble.com"
                 target="_blank"
