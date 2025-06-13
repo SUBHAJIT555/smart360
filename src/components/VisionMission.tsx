@@ -114,7 +114,7 @@ const VisionMission = () => {
               <img
                 src={visionImage}
                 alt="Our Vision"
-                className="w-full h-full rounded-xl border-2 border-[#aef6c7] object-cover"
+                className="w-full h-full rounded-xl border-2 border-[#e1e1e1] object-cover"
               />
               <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
             </div>
@@ -189,7 +189,7 @@ const VisionMission = () => {
               <img
                 src={misionImage}
                 alt="Our Mission"
-                className="w-full h-full rounded-xl border-2 border-[#aef6c7] object-cover"
+                className="w-full h-full rounded-xl border-2 border-[#e1e1e1] object-cover"
               />
               <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
             </div>
