@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import CustomButton from "../components/ui/CustomButton";
 import { useRef } from "react";
+import { Link } from "react-router";
 
 const CallToAction = () => {
   const containerRef = useRef(null);
@@ -189,10 +190,12 @@ const CallToAction = () => {
                   whileHover="hover"
                   whileTap="tap"
                 >
+                  <Link to="/contact-us">
                   <CustomButton
-                    className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
-                    text="Get Started With Us"
-                  />
+                      className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
+                      text="Get Started With Us"
+                    />
+                  </Link>
                 </motion.div>
               </motion.div>
 

@@ -1,16 +1,16 @@
 import {
   Outlet,
   ScrollRestoration,
-  useMatches,
-  useNavigation,
-  type GetScrollRestorationKeyFunction,
-  type UIMatch,
+  // useMatches,
+  // useNavigation,
+  // type GetScrollRestorationKeyFunction,
+  // type UIMatch,
 } from "react-router";
 import Navbar from "../components/ui/Navbar";
-import { useCallback } from "react";
+// import { useCallback } from "react";
 
 export const MainLayout = () => {
-  let navigation = useNavigation();
+  // let navigation = useNavigation();
 
   // You can provide a custom implementation of what "key" should be used to
   // cache scroll positions for a given location.  Using the location.key will
@@ -19,25 +19,25 @@ export const MainLayout = () => {
   // restoration and will also restore on normal link navigations to a
   // previously-accessed path.  Or - go nuts and lump many pages into a
   // single key (i.e., anything /wizard/* uses the same key)!
-  const getKey = useCallback(
-    (location: Location, matches: ReturnType<typeof useMatches>) => {
-      const match = matches.find(
-        (m: UIMatch<unknown, unknown>) =>
-          (m.handle as { scrollMode?: string })?.scrollMode
-      );
-      if (match?.handle?.scrollMode === "pathname") {
-        return location.pathname;
-      }
+  // const getKey = useCallback(
+  //   (location: Location, matches: ReturnType<typeof useMatches>) => {
+  //     const match = matches.find(
+  //       (m: UIMatch<unknown, unknown>) =>
+  //         (m.handle as { scrollMode?: string })?.scrollMode
+  //     );
+  //     if (match?.handle?.scrollMode === "pathname") {
+  //       return location.pathname;
+  //     }
 
-      return location.key;
-    },
-    []
-  );
+  //     return location.key;
+  //   },
+  //   []
+  // );
   return (
     <>
       <Navbar />
       <Outlet />
-      <ScrollRestoration getKey={getKey} />
+      <ScrollRestoration />
     </>
   );
 };

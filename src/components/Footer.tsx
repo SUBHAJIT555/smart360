@@ -1,5 +1,6 @@
 import CustomButton from "./ui/CustomButton";
 import { Link } from "react-router";
+import { motion } from "framer-motion";
 
 const Footer = () => {
   return (
@@ -31,16 +32,84 @@ const Footer = () => {
                 </h3>
                 <ul className="text-[#e1e1e1] text-lg font-thin mt-5">
                   <Link to="/">
-                    <li className="footer-link">Home</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Home
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link to="/about-us">
-                    <li className="footer-link">About</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        About
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link to="/services">
-                    <li className="footer-link">Services</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Services
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link to="/contact-us">
-                    <li className="footer-link">Contact</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Contact
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                 </ul>
               </div>
@@ -52,13 +121,64 @@ const Footer = () => {
                 </h3>
                 <ul className="text-[#e1e1e1] text-lg font-thin mt-5">
                   <Link to="/privacy-policy">
-                    <li className="footer-link">Privacy Policy</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Privacy Policy
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link to="/cookie-policy">
-                    <li className="footer-link">Cookie Policy</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Cookie Policy
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link to="/terms-and-conditions">
-                    <li className="footer-link">Terms & Condition</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Terms & Condition
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                 </ul>
               </div>
@@ -70,22 +190,73 @@ const Footer = () => {
                 </h3>
                 <ul className="text-[#e1e1e1] text-lg font-thin mt-5">
                   <Link
-                    to="/"
+                    to="https://www.facebook.com/102365441675992/photos/a.109713370941199/109714967607706/?type=3"
                     target="_blank"
                   >
-                    <li className="footer-link">Facebook</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Facebook
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link
-                    to="/"
+                    to="https://www.instagram.com/smart360cb/?igsh=MXBoeno4ZnViamVoeA%3D%3D&utm_source=qr#"
                     target="_blank"
                   >
-                    <li className="footer-link">Instagram</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Instagram
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                   <Link
-                    to="/"
+                    to="https://www.linkedin.com/company/smart360cb/?originalSubdomain=ae"
                     target="_blank"
                   >
-                    <li className="footer-link">LinkedIn</li>
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        LinkedIn
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
                   </Link>
                 </ul>
               </div>

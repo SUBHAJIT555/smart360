@@ -1,5 +1,8 @@
 import { FaEnvelope, FaPhone } from "react-icons/fa";
 import { motion } from "framer-motion";
+import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
+import "leaflet/dist/leaflet.css";
+import L from "leaflet";
 
 const ContactAddress = () => {
   const fadeInUp = {
@@ -63,18 +66,35 @@ const ContactAddress = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="w-full h-[400px] bg-gray-200 rounded-full"
+              className="w-full h-[400px] bg-gray-200 overflow-hidden"
             >
-              {/* Replace this div with actual Google Maps iframe */}
-              <iframe
-                src="https://www.google.com/maps/place/Al+Quoz+-+Dubai/@25.1413021,55.2027404,13z/data=!3m1!4b1!4m6!3m5!1s0x3e5f6964885557e3:0xa70149067c1c3458!8m2!3d25.1300046!4d55.2325182!16s%2Fg%2F12cq1zckp?entry=ttu&g_ep=EgoyMDI1MDYwOS4xIKXMDSoASAFQAw%3D%3D"
-                width="100%"
-                height="100%"
-                style={{ border: "2px solid #03534c", borderRadius: "20px" }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              ></iframe>
+              <MapContainer
+                center={[25.1300046, 55.2325182]}
+                zoom={13}
+                scrollWheelZoom={false}
+                style={{
+                  height: "100%",
+                  width: "100%",
+                  border: "2px solid #03534c",
+                  borderRadius: "20px",
+                }}
+              >
+                <TileLayer
+                  attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                  url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+                />
+                <Marker
+                  position={[25.1300046, 55.2325182]}
+                  icon={L.icon({
+                    iconUrl:
+                      "https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png",
+                    iconSize: [25, 41],
+                    iconAnchor: [12, 41],
+                  })}
+                >
+                  <Popup>Al Quoz 3, Dubai, UAE</Popup>
+                </Marker>
+              </MapContainer>
             </motion.div>
           </motion.div>
 
@@ -92,12 +112,12 @@ const ContactAddress = () => {
               <motion.div variants={staggerContainer} className="space-y-4">
                 <motion.a
                   variants={fadeInUp}
-                  href="mailto:info@company.com"
+                  href="mailto:info@smartthree60.com"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <div className="flex items-center">
                     <FaEnvelope className="mr-3 text-[#03534c] group-hover:text-[#0AA79A]" />
-                    <span>info@company.com</span>
+                    <span>info@smartthree60.com</span>
                   </div>
                   <div className="flex items-center">
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
@@ -141,7 +161,7 @@ const ContactAddress = () => {
               >
                 <motion.a
                   variants={fadeInUp}
-                  href="/"
+                  href="https://www.linkedin.com/company/smart360cb/?originalSubdomain=ae"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
@@ -159,7 +179,7 @@ const ContactAddress = () => {
 
                 <motion.a
                   variants={fadeInUp}
-                  href="/"
+                  href="https://www.instagram.com/smart360cb/?igsh=MXBoeno4ZnViamVoeA%3D%3D&utm_source=qr#"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
@@ -177,7 +197,7 @@ const ContactAddress = () => {
 
                 <motion.a
                   variants={fadeInUp}
-                  href="/"
+                  href="https://www.facebook.com/102365441675992/photos/a.109713370941199/109714967607706/?type=3"
                   target="_blank"
                   className="group relative text-[#03534c] text-xl  transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >

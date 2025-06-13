@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import CustomButton from "./ui/CustomButton";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-
+import { Link } from "react-router";
 
 import project1 from "../assets/projectimages/Project-1.webp";
 import project2 from "../assets/projectimages/Project-2.webp";
@@ -42,7 +42,7 @@ const FeatureProject = () => {
             <div className="flex items-baseline gap-2">
               <div className="h-3 w-3 bg-[#03534c] rounded-full"></div>
               <h2 className="text-2xl md:text-3xl font-normal text-[#03534c] mb-4">
-                Project 1
+                Interactive Kiosk
               </h2>
             </div>
             <div className="cardcontainer relative w-full h-[50vh] md:h-[75vh] overflow-hidden rounded-xl group hover:scale-95 transition-all duration-300">
@@ -63,11 +63,15 @@ const FeatureProject = () => {
                   duration: 0.5,
                 }}
               >
-                Interactive AI Photo Booth: Capture, Transform & Share! Take your photo, swap with custom avatars, download via QR code or print in HD
+                Interactive AI Photo Booth: Capture, Transform & Share! Take
+                your photo, swap with custom avatars, download via QR code or
+                print in HD
               </motion.h2>
             </div>
             <p className="text-xl text-[#03534c] mt-4 md:hidden">
-            Interactive AI Photo Booth: Capture, Transform & Share! Take your photo, swap with custom avatars, download via QR code or print in HD
+              Interactive AI Photo Booth: Capture, Transform & Share! Take your
+              photo, swap with custom avatars, download via QR code or print in
+              HD
             </p>
             <div className="w-full h-[1px] bg-[#0AA79A] mt-8 md:hidden"></div>
           </motion.div>
@@ -82,7 +86,7 @@ const FeatureProject = () => {
             <div className="flex items-baseline gap-2">
               <div className="h-3 w-3 bg-[#03534c] rounded-full"></div>
               <h2 className="text-2xl md:text-3xl font-normal text-[#03534c] mb-4">
-                Project 2
+                Retina-Ready Website
               </h2>
             </div>
             <div className="cardcontainer relative w-full h-[50vh] md:h-[75vh] overflow-hidden rounded-xl group hover:scale-95 transition-all duration-300">
@@ -103,11 +107,13 @@ const FeatureProject = () => {
                   duration: 0.5,
                 }}
               >
-                Real-time Stock Trading & Learning Platform: Live Market Data, Interactive Charts, Expert Analysis & Educational Resources
+                Real-time Stock Trading & Learning Platform: Live Market Data,
+                Interactive Charts, Expert Analysis & Educational Resources
               </motion.h2>
             </div>
             <p className="text-lg text-[#03534c] mt-4 md:hidden">
-            Real-time Stock Trading & Learning Platform: Live Market Data, Interactive Charts, Expert Analysis & Educational Resources
+              Real-time Stock Trading & Learning Platform: Live Market Data,
+              Interactive Charts, Expert Analysis & Educational Resources
             </p>
             <div className="w-full h-[1px] bg-[#0AA79A] mt-8 md:hidden"></div>
           </motion.div>
@@ -126,7 +132,7 @@ const FeatureProject = () => {
             <div className="flex items-baseline gap-2">
               <div className="h-3 w-3 bg-[#03534c] rounded-full"></div>
               <h2 className="text-2xl md:text-3xl font-normal text-[#03534c] mb-4">
-                Project 3
+                Print & Marketing
               </h2>
             </div>
             <div className="cardcontainer relative w-full h-[50vh] md:h-[75vh] overflow-hidden rounded-xl group hover:scale-95 transition-all duration-300">
@@ -147,11 +153,13 @@ const FeatureProject = () => {
                   duration: 0.5,
                 }}
               >
-                Professional Screen Printing Services: Custom Designs, Bulk Orders & Quality Merchandise
+                Professional Screen Printing Services: Custom Designs, Bulk
+                Orders & Quality Merchandise
               </motion.h2>
             </div>
             <p className="text-lg text-[#03534c] mt-4 md:hidden">
-            Professional Screen Printing Services: Custom Designs, Bulk Orders & Quality Merchandise
+              Professional Screen Printing Services: Custom Designs, Bulk Orders
+              & Quality Merchandise
             </p>
             <div className="w-full h-[1px] bg-[#0AA79A] mt-8 md:hidden"></div>
           </motion.div>
@@ -166,7 +174,7 @@ const FeatureProject = () => {
             <div className="flex items-baseline gap-2">
               <div className="h-3 w-3 bg-[#03534c] rounded-full"></div>
               <h2 className="text-2xl md:text-3xl font-normal text-[#03534c] mb-4">
-                Project 4
+                Event Management
               </h2>
             </div>
             <div className="cardcontainer relative w-full h-[50vh] md:h-[75vh] overflow-hidden rounded-xl group hover:scale-95 transition-all duration-300">
@@ -192,8 +200,8 @@ const FeatureProject = () => {
               </motion.h2>
             </div>
             <p className="text-lg text-[#03534c] mt-4 md:hidden">
-            Event Management, LED Screen Rentals, Audio Visual Solutions and
-                Professional Event Production Services
+              Event Management, LED Screen Rentals, Audio Visual Solutions and
+              Professional Event Production Services
             </p>
             <div className="w-full h-[1px] bg-[#0AA79A] mt-8 md:hidden"></div>
           </motion.div>
@@ -212,7 +220,7 @@ const FeatureProject = () => {
             <div className="flex items-baseline gap-2">
               <div className="h-3 w-3 bg-[#03534c] rounded-full"></div>
               <h2 className="text-2xl md:text-3xl font-normal text-[#03534c] mb-4">
-                Project 5
+                Audio Visual
               </h2>
             </div>
             <div className="cardcontainer relative w-full h-[50vh] md:h-[75vh] overflow-hidden rounded-xl group hover:scale-95 transition-all duration-300">
@@ -238,8 +246,8 @@ const FeatureProject = () => {
               </motion.h2>
             </div>
             <p className="text-lg text-[#03534c] mt-4 md:hidden">
-            Event Management, LED Screen Rentals, Audio Visual Solutions and
-                Professional Event Production Services
+              Event Management, LED Screen Rentals, Audio Visual Solutions and
+              Professional Event Production Services
             </p>
             <div className="w-full h-[1px] bg-[#0AA79A] mt-8 md:hidden"></div>
           </motion.div>
@@ -254,7 +262,7 @@ const FeatureProject = () => {
             <div className="flex items-baseline gap-2">
               <div className="h-3 w-3 bg-[#03534c] rounded-full"></div>
               <h2 className="text-2xl md:text-3xl font-normal text-[#03534c] mb-4">
-                Project 6
+                Modern App
               </h2>
             </div>
             <div className="cardcontainer relative w-full h-[50vh] md:h-[75vh] overflow-hidden rounded-xl group hover:scale-95 transition-all duration-300">
@@ -280,18 +288,21 @@ const FeatureProject = () => {
               </motion.h2>
             </div>
             <p className="text-lg text-[#03534c] mt-4 md:hidden">
-            Creative AI-Powered Wallpaper Generator App with Downloadable Custom Designs
+              Creative AI-Powered Wallpaper Generator App with Downloadable
+              Custom Designs
             </p>
             <div className="w-full h-[1px] bg-[#0AA79A] mt-8 md:hidden"></div>
           </motion.div>
         </div>
       </div>
-      
+
       <div className="w-full flex justify-center items-center mt-10">
-        <CustomButton
-          className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-base md:text-xl!"
-          text="Contact Us Now For More Details"
-        />
+        <Link to="/contact-us">
+          <CustomButton
+            className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-base md:text-xl!"
+            text="Contact Us Now For More Details"
+          />
+        </Link>
       </div>
     </div>
   );

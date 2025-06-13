@@ -11,7 +11,7 @@ import {
 } from "react-icons/fa";
 import CustomButton from "./ui/CustomButton";
 import { motion } from "framer-motion";
-
+import { Link } from "react-router";
 import premiumPrinting from "../assets/serviceImages/printing.webp";
 import marketCampaign from "../assets/serviceImages/marketCampaing.webp";
 import corporateGifts from "../assets/serviceImages/corporateGifts.webp";
@@ -244,10 +244,12 @@ const ServiceDetails = () => {
                   ))}
                 </motion.ul>
                 <motion.div variants={fadeInUp}>
-                  <CustomButton
-                    className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! mt-4"
-                    text="Get Started With Us"
-                  />
+                  <Link to="/contact-us">
+                    <CustomButton
+                      className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! mt-4"
+                      text="Get Started With Us"
+                    />
+                  </Link>
                 </motion.div>
               </div>
               <motion.div className="flex-1" variants={fadeInUp}>

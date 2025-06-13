@@ -1,63 +1,94 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import rashid from "../assets/testimonials/RashidAlNuaimi.webp";
+import fatima from "../assets/testimonials/FatimaAlMazrouei.webp";
+import mohammed from "../assets/testimonials/MohammedAlFalasi.webp";
+import leila from "../assets/testimonials/LeilaRahman.webp";
+import khaled from "../assets/testimonials/KhaledBinSaeed.webp";
 
 const testimonials = [
   {
-    company: "Karman Ventures",
-    reviewer: "William Barnes",
-    read: true,
-    details: {
-      tags: ["VENTURE CAPITAL", "PITCH DECK", "STRATEGY"],
-      image: "https://randomuser.me/api/portraits/men/32.jpg",
-      text: `Smart 360 provided us with a compelling pitch deck that helped us communicate our vision to investors. Their strategic input and design expertise were invaluable throughout the process.`,
-    },
-  },
-  {
-    company: "Planetly",
-    reviewer: "Nina Walloch",
+    company: "EmirateTech Solutions",
+    reviewer: "Rashid Al Nuaimi",
     read: true,
     details: {
       tags: [
-        "AGENCY",
-        "BIG NEWS DECK",
-        "BRANDED TEMPLATE",
-        "INVESTOR DECK",
-        "PRODUCT PRESENTATION",
-        "SALES DECK",
-        "STARTUP PITCH",
+        "EVENT MANAGEMENT",
+        "CORPORATE GALA",
+        "STAGE DESIGN",
+        "VENDOR COORDINATION",
+        "BRAND ACTIVATION",
       ],
-      image: "https://randomuser.me/api/portraits/women/44.jpg",
-      text: `Ihor and his team tackled the projects with great professionalism and creativity. They understood our brand value and turned this into excellent slide designs. The process was seamless and very effective, so we decided to roll this out across all our presentation decks. Furthermore, their understanding, professionalism, and creativity have secured a continued partnership.`,
+      image: rashid,
+      text: `Working with Smart 360 on our annual tech summit was a game-changer. Their attention to detail, coordination, and creative execution turned our vision into an unforgettable experience. The professionalism of the entire team ensured everything ran flawlessly. We’re already planning our next event with them.`,
     },
   },
+
   {
-    company: "Workiz Easy",
-    reviewer: "Tomer Levy",
+    company: "Zahra Gifts & More",
+    reviewer: "Fatima Al Mazrouei",
     read: true,
     details: {
-      tags: ["SALES ENABLEMENT", "TRAINING DECK", "CUSTOM DESIGN"],
-      image: "https://randomuser.me/api/portraits/men/45.jpg",
-      text: `The Smart 360 team created a training deck that was both visually engaging and easy to follow. Our sales team found it extremely helpful and motivating.`,
+      tags: [
+        "CORPORATE GIFTS",
+        "CUSTOMIZED MERCH",
+        "BRAND PACKAGING",
+        "GIFT CONSULTATION",
+        "SEASONAL CAMPAIGNS",
+      ],
+      image: fatima,
+      text: `Smart 360 exceeded our expectations with their beautifully curated corporate gift boxes. Every detail – from packaging to personalization – was flawless. Our clients were impressed, and we received excellent feedback. We highly recommend them for premium corporate gifting needs.`,
     },
   },
+
   {
-    company: "GreenTech Solutions",
-    reviewer: "Sarah Kim",
+    company: "Vision Print House",
+    reviewer: "Mohammed Al Falasi",
     read: true,
     details: {
-      tags: ["PITCH DECK", "CORPORATE DESIGN", "MARKETING MATERIALS"],
-      image: "https://randomuser.me/api/portraits/women/65.jpg",
-      text: `The Smart 360 team delivered beyond our expectations. Their attention to detail and creative approach helped us secure new investors and elevate our brand. We highly recommend their services!`,
+      tags: [
+        "PREMIUM PRINTING",
+        "LUXURY FINISHES",
+        "MARKETING COLLATERAL",
+        "BROCHURES",
+        "BUSINESS CARDS",
+      ],
+      image: mohammed,
+      text: `We partnered with Smart 360 for a large-scale printing campaign, and the outcome was impeccable. The quality, turnaround time, and attention to our branding were top-notch. Their team really understands premium printing and delivers excellence at every step.`,
     },
   },
+
   {
-    company: "NextGen Apps",
-    reviewer: "Alex Johnson",
+    company: "Nova WebTech",
+    reviewer: "Leila Rahman",
     read: true,
     details: {
-      tags: ["APP LAUNCH", "PRODUCT PRESENTATION", "BRANDING"],
-      image: "https://randomuser.me/api/portraits/men/85.jpg",
-      text: `We worked with Smart 360 for our app launch presentation. The branding and storytelling were spot on, and the visuals made a huge impact at our event.`,
+      tags: [
+        "WEB DEVELOPMENT",
+        "APP UI/UX",
+        "CUSTOM CMS",
+        "REACT",
+        "MOBILE-FIRST DESIGN",
+      ],
+      image: leila,
+      text: `Smart 360 brought our digital ideas to life with stunning web and app development. Their UI/UX capabilities are outstanding and they truly listened to our goals. The result was a sleek, user-friendly platform that elevated our brand. A highly skilled and reliable partner.`,
+    },
+  },
+
+  {
+    company: "DigitalPulse UAE",
+    reviewer: "Khaled Bin Saeed",
+    read: true,
+    details: {
+      tags: [
+        "DIGITAL MARKETING",
+        "SEO",
+        "SOCIAL MEDIA CAMPAIGNS",
+        "PAID ADS",
+        "BRAND GROWTH",
+      ],
+      image: khaled,
+      text: `Our digital presence skyrocketed after we engaged Smart 360 for our marketing campaigns. From SEO to targeted ad strategies, their execution was precise and results-driven. We saw measurable growth in traffic and conversions within weeks. Truly exceptional service!`,
     },
   },
 ];
@@ -114,7 +145,9 @@ const TestimonialSection = () => {
                     : "md:text-left md:col-span-3 col-span-3"
                 }`}
               >
-                <span className="underline text-lg">{t.company}</span>
+                <span className="underline text-lg text-[#03534c]">
+                  {t.company}
+                </span>
               </div>
               {/* Reviewer and details */}
               <div
@@ -125,7 +158,7 @@ const TestimonialSection = () => {
                 } lg:col-span-8`}
               >
                 <div
-                  className={`font-medium text-lg text-center ${
+                  className={`font-medium text-lg text-center text-[#03534c] ${
                     idx === openIdx ? "md:text-2xl " : "md:text-lg"
                   }`}
                 >
@@ -148,7 +181,7 @@ const TestimonialSection = () => {
                           {t.details.tags.map((tag) => (
                             <span
                               key={tag}
-                              className="inline-block border border-zinc-600 rounded-full px-4 py-1 text-md mb-1"
+                              className="inline-block border text-[#03534c] border-[#0aa37a] rounded-full px-4 py-1 text-md mb-1"
                             >
                               {tag}
                             </span>
@@ -161,7 +194,7 @@ const TestimonialSection = () => {
                             alt={t.reviewer}
                             className="w-28 h-28 rounded-lg object-cover mb-2"
                           />
-                          <p className="max-w-xl text-zinc-700 text-lg text-left">
+                          <p className="max-w-xl text-[#03534c] text-lg text-left">
                             {t.details.text}
                           </p>
                         </div>
@@ -180,7 +213,7 @@ const TestimonialSection = () => {
               >
                 {t.read ? (
                   <button
-                    className="underline font-medium text-lg text-[#03534c] hover:text-[#03534c] transition"
+                    className="underline font-medium text-lg text-[#03534c] hover:text-[#0aa37a] transition"
                     onClick={() => setOpenIdx(openIdx === idx ? null : idx)}
                   >
                     {openIdx === idx ? "CLOSE" : "READ"}

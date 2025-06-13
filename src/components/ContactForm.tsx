@@ -7,7 +7,9 @@ const budgetOptions = [
   "<AED 1,000",
   "AED 1,000-AED 5,000",
   "AED 5,000-AED 10,000",
-  ">AED 10,000",
+  "AED 10,000-AED 20,000",
+  "AED 20,000-AED 50,000",
+  ">AED 50,000",
 ];
 
 export default function ContactForm() {

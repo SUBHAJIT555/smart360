@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import CustomButton from "./ui/CustomButton";
@@ -12,6 +12,7 @@ import {
   Sparkles,
   Zap,
 } from "lucide-react";
+import { Link } from "react-router";
 
 interface ServiceBriefProps {
   heading: string;
@@ -44,7 +45,7 @@ const ServiceBrief = ({
     },
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
@@ -53,7 +54,7 @@ const ServiceBrief = ({
     },
   };
 
-  const pointVariants = {
+  const pointVariants: Variants = {
     hidden: {
       opacity: 0,
       x: -50,
@@ -137,10 +138,12 @@ const ServiceBrief = ({
           </motion.ul>
 
           <motion.div variants={itemVariants}>
-            <CustomButton
-              className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
-              text="Contact Us Now "
-            />
+            <Link to="/contact-us">
+              <CustomButton
+                className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
+                text="Contact Us Now "
+              />
+            </Link>
           </motion.div>
         </div>
 

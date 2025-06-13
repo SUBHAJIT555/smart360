@@ -1,6 +1,7 @@
 import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import CustomButton from "./ui/CustomButton";
+import { Link } from "react-router";
 
 interface AboutHeroProps {
   title: string;
@@ -25,7 +26,7 @@ const AboutHero: React.FC<AboutHeroProps> = ({
   return (
     <div
       ref={containerRef}
-      className="relative h-screen w-full overflow-hidden" 
+      className="relative h-screen w-full overflow-hidden"
     >
       {/* Background Image with Parallax */}
       <motion.div
@@ -74,10 +75,12 @@ const AboutHero: React.FC<AboutHeroProps> = ({
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <CustomButton
-              className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
-              text="Get Started With Us"
-            />
+            <Link to="/contact-us">
+              <CustomButton
+                className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
+                text="Get Started With Us"
+              />
+            </Link>
           </motion.div>
         </div>
       </motion.div>

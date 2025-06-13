@@ -1,6 +1,7 @@
 import { useRef, useEffect, useState } from "react";
 import gsap from "gsap";
 import CustomButton from "./ui/CustomButton";
+import { Link } from "react-router";
 
 import heroVideo from "../assets/video/smart360 hero video.webm";
 
@@ -98,10 +99,12 @@ const HeroSection = () => {
           <h1 className="text-3xl md:text-5xl lg:text-8xl font-black leading-none text-[#03534c] tracking-tight [-webkit-text-stroke:0.5px_#e1e1e1]">
             EXPERIENCES
           </h1>
-          <CustomButton
-            className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
-            text="Get Started With Us"
-          />
+          <Link to="/contact-us">
+            <CustomButton
+              className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
+              text="Get Started With Us"
+            />
+          </Link>
         </div>
       </section>
       <div className="h-px w-full bg-zinc-400 mb-7"></div>
