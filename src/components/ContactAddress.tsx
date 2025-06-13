@@ -131,7 +131,8 @@ const ContactAddress = () => {
                 </motion.a>
                 <motion.a
                   variants={fadeInUp}
-                  href="tel:+971123456789"
+                  href="tel:+971504602632"
+                  target="_blank"
                   className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
                 >
                   <div className="flex items-center">

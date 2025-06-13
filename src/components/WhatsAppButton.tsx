@@ -24,7 +24,7 @@ const WhatsAppButton = () => {
 
   const handleWhatsAppClick = () => {
     // Replace with your WhatsApp number
-    const phoneNumber = "1234567890";
+    const phoneNumber = "+971504602632";
     const message = "Hello! I'm interested in your services.";
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
       message
