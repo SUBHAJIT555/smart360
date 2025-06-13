@@ -358,14 +358,15 @@ const Footer = () => {
           <div className="w-full flex justify-center items-center py-5 px-10">
             <p className="text-[#e1e1e1] text-md leading-none text-center">
               &copy; {new Date().getFullYear()}{" "}
-              <a href="https://www.smartthree60.com">
+              <Link to="/" className="text-[#aef6c7] text-md font-normal">
                 Smart 360 Commercial Brokerage LLC.
-              </a>{" "}
+              </Link>{" "}
               All rights reserved.&nbsp; Developed by:&nbsp;
               <a
                 href="https://www.codecobble.com"
                 target="_blank"
                 className="text-[#aef6c7] text-md font-normal"
+                rel="noopener noreferrer"
               >
                 CodeCobble
               </a>
