@@ -202,7 +202,7 @@ const ServiceDetails = () => {
             <motion.div
               key={service.title}
               className={`flex flex-col ${index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
-                } items-center gap-12`}
+                } items-center gap-12 px-2 pb-2`}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-100px" }}
@@ -252,6 +252,23 @@ const ServiceDetails = () => {
                 </motion.div>
               </div>
               <motion.div className="flex-1" variants={fadeInUp}>
+                <div className="relative w-full h-60 sm:h-80 md:h-96">
+                  <div
+                    className={`absolute top-2 ${index % 2 === 0 ? "left-2" : "right-2"} w-full h-full bg-[#03534c] rounded-xl -z-10`}
+                  ></div>
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full rounded-xl border-3 border-[#e1e1e1] object-cover"
+                    onError={(e) => {
+                      e.currentTarget.src = "https://via.placeholder.com/800x450?text=Service+Image";
+                    }}
+                  />
+                  <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
+                </div>
+              </motion.div>
+
+              {/* <motion.div className="flex-1" variants={fadeInUp}>
                 <div className="relative h-[400px] w-full">
                   <div
                     className={`absolute top-2 ${index % 2 === 0 ? "left-2" : "right-2"
@@ -268,7 +285,7 @@ const ServiceDetails = () => {
                   />
                   <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
                 </div>
-              </motion.div>
+              </motion.div> */}
             </motion.div>
           ))}
         </div>
