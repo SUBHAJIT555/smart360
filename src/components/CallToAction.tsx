@@ -125,7 +125,9 @@ const CallToAction = () => {
                     // whileHover={{ scale: 1.2 }}
                     className="w-2 h-2 rounded-full bg-[#0AA79A]"
                   />
-                  <p className="text-[#03534c] text-xl underline underline-offset-4 decoration-1 decoration-[#0AA79A]">{text}</p>
+                  <p className="text-[#03534c] text-xl underline underline-offset-4 decoration-1 decoration-[#0AA79A]">
+                    {text}
+                  </p>
                 </motion.div>
               ))}
             </motion.div>
@@ -164,10 +166,12 @@ const CallToAction = () => {
                   whileHover="hover"
                   whileTap="tap"
                 >
-                  <CustomButton
-                    className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
-                    text="Give Us a Call"
-                  />
+                  <Link to="tel:+971504602632" target="_blank">
+                    <CustomButton
+                      className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
+                      text="Give Us a Call"
+                    />
+                  </Link>
                 </motion.div>
 
                 <motion.div variants={itemVariants} className="relative">
@@ -181,7 +185,9 @@ const CallToAction = () => {
                     <div className="w-full border-t border-[#0AA79A]" />
                   </motion.div>
                   <div className="relative flex justify-center text-sm">
-                    <span className="px-2 bg-[#03534c] text-[#AEF6C7] text-lg rounded-md">or</span>
+                    <span className="px-2 bg-[#03534c] text-[#AEF6C7] text-lg rounded-md">
+                      or
+                    </span>
                   </div>
                 </motion.div>
 
@@ -191,7 +197,7 @@ const CallToAction = () => {
                   whileTap="tap"
                 >
                   <Link to="/contact-us">
-                  <CustomButton
+                    <CustomButton
                       className="h-[50px] w-fit bg-[#03534c]! text-[#AEF6C7]!"
                       text="Get Started With Us"
                     />
