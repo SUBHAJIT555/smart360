@@ -54,14 +54,14 @@ const AboutHero: React.FC<AboutHeroProps> = ({
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-5xl md:text-7xl font-bold text-[#aef6c7] leading-tight tracking-tight">
+            <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold text-[#aef6c7] leading-tight tracking-tight">
               {title}
             </h1>
             <div className="w-24 h-1 bg-[#aef6c7] mx-auto rounded-full" />
           </motion.div>
 
           <motion.p
-            className="text-lg md:text-xl text-[#aef6c7] font-light max-w-2xl mx-auto leading-relaxed"
+            className="md:text-lg lg:text-xl text-[#aef6c7] font-light max-w-2xl mx-auto leading-relaxed"
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
@@ -77,7 +77,7 @@ const AboutHero: React.FC<AboutHeroProps> = ({
           >
             <Link to="/contact-us">
               <CustomButton
-                className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-xl!"
+                className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! md:text-xl!"
                 text="Get Started With Us"
               />
             </Link>

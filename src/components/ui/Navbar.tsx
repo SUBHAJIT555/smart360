@@ -25,7 +25,7 @@ const Navbar = () => {
       console.log("scrollY", scrollY?.get(), scrollY?.getPrevious());
       setHidden(
         scrollY?.get() > 50 &&
-          (scrollY?.getPrevious() ?? 0) < (scrollY?.get() ?? 0)
+        (scrollY?.getPrevious() ?? 0) < (scrollY?.get() ?? 0)
       );
       setIsAtTop(scrollY.get() === 0);
       setIsScrollingDown((scrollY?.get() ?? 0) > (scrollY?.getPrevious() ?? 0));
@@ -44,10 +44,10 @@ const Navbar = () => {
   };
 
   const menuItems = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/about-us" },
-    { name: "Services", href: "/services" },
-    { name: "Contact", href: "/contact-us" },
+    { key: 1, name: "Home", href: "/" },
+    { key: 2, name: "About", href: "/about-us" },
+    { key: 3, name: "Services", href: "/services" },
+    { key: 4, name: "Contact", href: "/contact-us" },
   ];
 
   return (
@@ -64,11 +64,10 @@ const Navbar = () => {
             }}
             animate={hidden ? "hidden" : "visible"}
             transition={{ duration: 0.35, ease: "easeInOut" }}
-            className={`max-w-7xl mx-auto flex justify-between items-center px-5 py-5 rounded-lg mt-4 bg-[#03534c]/20   ${
-              (isAtTop && !isMenuOpen) || isScrollingDown
-                ? "bg-transparent"
-                : "bg-[#03534c]/20 backdrop-blur-lg shadow-md"
-            }`}
+            className={`max-w-7xl mx-auto flex justify-between items-center px-5 py-5 rounded-lg mt-4 bg-[#03534c]/20   ${(isAtTop && !isMenuOpen) || isScrollingDown
+              ? "bg-transparent"
+              : "bg-[#03534c]/20 backdrop-blur-lg shadow-md"
+              }`}
           >
             <div className="mr-auto">
               <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#fff]">
@@ -80,6 +79,7 @@ const Navbar = () => {
             <ul className="hidden lg:flex space-x-8 list-none">
               {menuItems.map((item, index) => (
                 <motion.li
+                  key={item.key}
                   className="relative text-xl text-[#fff]! font-medium hover:text-[#aef6c7]! transition-colors group"
                   whileHover={{ color: "#aef6c7" }}
                   whileTap={{ scale: 0.95 }}

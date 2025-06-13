@@ -7,7 +7,9 @@ import {
   // type UIMatch,
 } from "react-router";
 import Navbar from "../components/ui/Navbar";
-// import { useCallback } from "react";
+import ScrollToTop from "../components/ScrollToTop";
+import WhatsAppButton from "../components/WhatsAppButton";
+
 
 export const MainLayout = () => {
   // let navigation = useNavigation();
@@ -34,10 +36,14 @@ export const MainLayout = () => {
   //   []
   // );
   return (
-    <>
+    <div className="min-h-screen flex flex-col">
       <Navbar />
-      <Outlet />
+      <main className="flex-grow">
+        <Outlet />
+      </main>
+      <ScrollToTop />
       <ScrollRestoration />
-    </>
+      <WhatsAppButton />
+    </div>
   );
 };

@@ -181,7 +181,7 @@ const services = [
 const ServiceDetails = () => {
   return (
     <div className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto overflow-hidden">
         <motion.div
           className="text-center mb-16"
           initial="hidden"
@@ -201,9 +201,8 @@ const ServiceDetails = () => {
           {services.map((service, index) => (
             <motion.div
               key={service.title}
-              className={`flex flex-col ${
-                index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
-              } items-center gap-12`}
+              className={`flex flex-col ${index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
+                } items-center gap-12`}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-100px" }}
@@ -255,9 +254,8 @@ const ServiceDetails = () => {
               <motion.div className="flex-1" variants={fadeInUp}>
                 <div className="relative h-[400px] w-full">
                   <div
-                    className={`absolute top-2 ${
-                      index % 2 === 0 ? "left-2" : "right-2"
-                    } w-full h-full bg-[#03534c] rounded-xl -z-10`}
+                    className={`absolute top-2 ${index % 2 === 0 ? "left-2" : "right-2"
+                      } w-full h-full bg-[#03534c] rounded-xl -z-10`}
                   ></div>
                   <img
                     src={service.image}
