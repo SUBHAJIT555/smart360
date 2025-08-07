@@ -22,11 +22,7 @@ const FeatureProject = () => {
           Featured Projects
         </h3>
         <p className="text-xl md:text-2xl lg:text-3xl font-thin text-[#03534c] mt-5">
-          Explore our showcase of innovative design solutions, from eye-catching
-          print materials to impactful marketing campaigns. Each project
-          demonstrates our commitment to creativity, quality, and delivering
-          results that exceed expectations. See how we've helped businesses
-          transform their ideas into compelling visual stories.
+          Discover our comprehensive portfolio of professional services, featuring cutting-edge web and app development, seamless event management solutions, expert financial advisory services, strategic digital marketing campaigns, and high-quality printing services. Each project showcases our dedication to excellence and our ability to deliver transformative results that help businesses thrive in today's competitive landscape.
         </p>
       </div>
       <div className="px-5 md:px-15">

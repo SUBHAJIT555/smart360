@@ -11,8 +11,8 @@ const Services = () => {
   return (
     <div>
       <AboutHero
-        title="Event & Digital Solutions"
-        subtitle="We deliver end-to-end services from events to digital solutions, specializing in event management, corporate gifting, marketing, design, interactive tech and development - bringing your vision to life."
+        title="Event & Digital Solutions to Financial Advisory"
+        subtitle="We deliver comprehensive services from event management to financial guidance, specializing in corporate events, digital solutions, wealth management, and investment planning - empowering your success through expert solutions."
         imageUrl={heroImage}
       />
       <ServiceBrief

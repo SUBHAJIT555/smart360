@@ -71,10 +71,11 @@ const Footer = () => {
                   Smart 360 Commercial Brokerage L.L.C.
                 </h3>
                 <p className="mt-4 text-[#e1e1e1] text-md font-normal leading-none max-w-sm">
-                  Smart 360 is your creative and digital solutions partner. We
-                  offer brand identity, digital marketing, web development,
-                  printing, and event services to help businesses thrive. Our
-                  team transforms ideas into impactful results.
+                  Smart 360 is your comprehensive solutions partner. We offer
+                  brand identity, digital marketing, web development, printing,
+                  event services, and expert financial advisory services to help
+                  businesses thrive. Our team transforms ideas into impactful
+                  results while ensuring your financial success.
                 </p>
               </div>
 
@@ -137,6 +138,27 @@ const Footer = () => {
                     >
                       <span className="relative inline-block transition-colors">
                         Services
+                        <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
+                      </span>
+                      <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                        →
+                      </span>
+                    </motion.li>
+                  </Link>
+
+                  <Link to="/financial-advisory">
+                    <motion.li
+                      className="footer-link group relative flex items-center cursor-pointer"
+                      whileHover={{ x: 8 }}
+                      whileTap={{ scale: 0.96 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 20,
+                      }}
+                    >
+                      <span className="relative inline-block transition-colors">
+                        Financial Advisory
                         <span className="absolute left-0 -bottom-0.5 h-[1px] bg-[#aef6c7] w-0 group-hover:w-full transition-all duration-300"></span>
                       </span>
                       <span className="ml-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">

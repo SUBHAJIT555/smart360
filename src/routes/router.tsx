@@ -7,6 +7,7 @@ import Contact from "../pages/Contact";
 import TermsAndConditions from "../pages/TermsAndConditions";
 import PrivacyPolicy from "../pages/PrivacyPolicy";
 import CookiePolicy from "../pages/CookiePolicy";
+import FinancialAdvisory from "../pages/FinancialAdvisory";
 
 export const router = createBrowserRouter([
   {
@@ -21,6 +22,10 @@ export const router = createBrowserRouter([
       {
         path: "services",
         element: <Services />,
+      },
+      {
+        path:"financial-advisory",
+        element: <FinancialAdvisory />,
       },
 
       {

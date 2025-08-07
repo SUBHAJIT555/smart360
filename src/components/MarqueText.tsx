@@ -7,10 +7,11 @@ import {
   MdBrush,
   MdSportsEsports,
   MdEvent,
-  MdWeb,
   MdPhoneIphone,
   MdTrendingUp,
 } from "react-icons/md";
+import { FaMoneyBillTrendUp } from "react-icons/fa6";
+
 
 const MarqueText = () => {
   const [marqueeDuration, setMarqueeDuration] = useState(5);
@@ -187,16 +188,15 @@ const MarqueText = () => {
               {/* Website Development Service */}
               <div className="group border-[#03534c] border-1 p-4 md:p-6 rounded-xl transition-all duration-300 cursor-pointer">
                 <div className="flex items-center mb-2 md:mb-3">
-                  <MdWeb className="text-2xl md:text-3xl text-[#03534c] mr-2" />
+                  <FaMoneyBillTrendUp className="text-2xl md:text-3xl text-[#03534c] mr-2" />
                   <h3 className="text-[#03534c] text-xl md:text-2xl font-bold">
-                    Website Development
+                    Financial Advisory
                   </h3>
                 </div>
                 <div className="h-px w-full bg-zinc-500 mb-2 md:mb-3"></div>
                 <p className="text-[#03534c]  text-lg md:text-2xl">
-                  Custom website development solutions with modern technologies,
-                  responsive design, and seamless user experience to establish
-                  your digital presence.
+                  Financial advisory services to help you make informed
+                  decisions about your finances and investments.
                 </p>
               </div>
 
@@ -205,7 +205,7 @@ const MarqueText = () => {
                 <div className="flex items-center mb-2 md:mb-3">
                   <MdPhoneIphone className="text-2xl md:text-3xl text-[#03534c] mr-2" />
                   <h3 className="text-[#03534c] text-xl md:text-2xl font-bold">
-                    App Development
+                    Web & App Development
                   </h3>
                 </div>
                 <div className="h-px w-full bg-zinc-500 mb-2 md:mb-3"></div>

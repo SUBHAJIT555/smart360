@@ -47,7 +47,8 @@ const Navbar = () => {
     { key: 1, name: "Home", href: "/" },
     { key: 2, name: "About", href: "/about-us" },
     { key: 3, name: "Services", href: "/services" },
-    { key: 4, name: "Contact", href: "/contact-us" },
+    { key: 4, name: "Financial Advisory", href: "/financial-advisory" },
+    { key: 5, name: "Contact", href: "/contact-us" },
   ];
 
   return (

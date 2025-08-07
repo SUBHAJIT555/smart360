@@ -36,6 +36,21 @@ const Faq = () => {
       answer:
         "We accept all major design file formats including PDF, AI, EPS, PSD, and high-resolution JPG/PNG files. For best results, we recommend vector formats for printing projects.",
     },
+    {
+      question: "What financial advisory services do you provide?",
+      answer:
+        "We provide comprehensive financial advisory services including investment planning, retirement planning, tax optimization strategies, and wealth management solutions tailored to your financial goals.",
+    },
+    {
+      question: "How do you ensure the security of financial information?",
+      answer:
+        "We maintain strict confidentiality protocols and use industry-standard encryption for all financial data. Our systems are regularly audited and updated to ensure maximum security of your sensitive information.",
+    },
+    {
+      question: "What qualifications do your financial advisors have?",
+      answer:
+        "Our financial advisors are certified professionals with relevant industry certifications and extensive experience in financial planning and wealth management. They regularly undergo training to stay updated with market trends and regulations.",
+    },
   ];
 
   return (

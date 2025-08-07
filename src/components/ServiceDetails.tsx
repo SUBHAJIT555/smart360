@@ -9,6 +9,8 @@ import {
   FaMobileAlt,
   FaBullhorn,
 } from "react-icons/fa";
+import { FaMoneyBillTrendUp } from "react-icons/fa6";
+
 import CustomButton from "./ui/CustomButton";
 import { motion } from "framer-motion";
 import { Link } from "react-router";
@@ -21,6 +23,7 @@ import eventManagement from "../assets/serviceImages/eventManagement.webp";
 import websiteDevelopment from "../assets/serviceImages/webDevelopment.webp";
 import appDevelopment from "../assets/serviceImages/appDevelopment.webp";
 import digitalMarketing from "../assets/serviceImages/digitalMarketing.webp";
+import financialAdvisory from "../assets/Expert-Financial-Advisory-01.webp";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 20 },
@@ -50,6 +53,21 @@ const fadeInRight = {
 };
 
 const services = [
+  {
+    title: "Financial Advisory",
+    subtitle: "Expert Financial Guidance",
+    description:
+      "Get expert financial advice to make informed decisions about your finances and investments.",
+    points: [
+      "Investment planning",
+      "Retirement planning",
+      "Tax optimization strategies",
+      "Wealth management solutions",
+    ],
+    icon: FaMoneyBillTrendUp,
+    image: financialAdvisory,
+    link: "/financial-advisory",
+  },
   {
     title: "Premium Printing",
     subtitle: "High-Quality Print Solutions",
@@ -201,8 +219,9 @@ const ServiceDetails = () => {
           {services.map((service, index) => (
             <motion.div
               key={service.title}
-              className={`flex flex-col ${index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
-                } items-center gap-12 px-2 pb-2`}
+              className={`flex flex-col ${
+                index % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"
+              } items-center gap-12 px-2 pb-2`}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-100px" }}
@@ -243,7 +262,7 @@ const ServiceDetails = () => {
                   ))}
                 </motion.ul>
                 <motion.div variants={fadeInUp}>
-                  <Link to="/contact-us">
+                  <Link to={service.link || "/contact-us"}>
                     <CustomButton
                       className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! mt-4"
                       text="Get Started With Us"
@@ -254,14 +273,17 @@ const ServiceDetails = () => {
               <motion.div className="flex-1" variants={fadeInUp}>
                 <div className="relative w-full h-60 sm:h-80 md:h-96">
                   <div
-                    className={`absolute top-2 ${index % 2 === 0 ? "left-2" : "right-2"} w-full h-full bg-[#03534c] rounded-xl -z-10`}
+                    className={`absolute top-2 ${
+                      index % 2 === 0 ? "left-2" : "right-2"
+                    } w-full h-full bg-[#03534c] rounded-xl -z-10`}
                   ></div>
                   <img
                     src={service.image}
                     alt={service.title}
                     className="w-full h-full rounded-xl border-3 border-[#e1e1e1] object-cover"
                     onError={(e) => {
-                      e.currentTarget.src = "https://via.placeholder.com/800x450?text=Service+Image";
+                      e.currentTarget.src =
+                        "https://via.placeholder.com/800x450?text=Service+Image";
                     }}
                   />
                   <div className="pointer-events-none absolute right-0 bottom-0 w-full h-full" />
