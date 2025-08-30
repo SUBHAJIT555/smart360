@@ -8,7 +8,7 @@ import {
 } from "@heroicons/react/24/outline";
 import { GamepadIcon } from "lucide-react";
 
-import creativeAgency from "../assets/aboutimages/CreativeAgency.webp";
+import creativeAgency from "../assets/aboutimages/creativeAgency.webp";
 import eventManagement from "../assets/aboutimages/eventManagement.webp";
 import corporateGifts from "../assets/aboutimages/corporateGifts.webp";
 import digitalMarketing from "../assets/aboutimages/DigitalMarketing.webp";
