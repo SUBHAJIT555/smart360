@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         $mail->Port       = 465;
 
         $mail->setFrom('admin@smartthree60.com', 'Smart 360 Enquiry');
-        $mail->addAddress('aditya@codecobble.com', 'Aditya');
+        $mail->addAddress('info@smartthree60.com', 'Smart360');
 
         $mail->isHTML(true);
 

@@ -12,19 +12,19 @@ const Services = () => {
     <div>
       <AboutHero
         title="Event & Digital Solutions to Financial Advisory"
-        subtitle="We deliver comprehensive services from event management to financial guidance, specializing in corporate events, digital solutions, wealth management, and investment planning - empowering your success through expert solutions."
+        subtitle="From creative agency excellence to seamless event management and expert financial advisory, we deliver comprehensive solutions that transform your vision into reality, drive growth, and secure your financial future."
         imageUrl={heroImage}
       />
       <ServiceBrief
         heading="Full-Service Solutions Provider"
-        subHeading="Your One-Stop Partner for Events & Digital Excellence"
-        paragraph="We specialize in creating impactful experiences and solutions across multiple domains. Our team of experts delivers exceptional results in event management, corporate gifting, digital marketing, creative services, interactive technologies, and development - all tailored to elevate your brand and engage your audience."
+        subHeading="Your One-Stop Partner for Creative Agency, Event Management & Financial Advisory"
+        paragraph="We specialize in creating impactful experiences and solutions across multiple domains. Our team of experts delivers exceptional results in event management, corporate gifting, digital marketing, creative services, financial advisory, and development - all tailored to elevate your brand and secure your financial future."
         points={[
           "Complete Event Management Services - From Planning to Execution",
-          "Custom Corporate Gift Solutions for Lasting Impressions",
+          "Custom Corporate Gift Solutions for Lasting Impressions", 
           "Strategic Digital Marketing & Creative Agency Services",
-          "Interactive Kiosk Games & Engaging Digital Experiences",
-          "Professional Audio-Video Support for Events",
+          "Professional Financial Advisory & Wealth Management",
+          "Interactive Kiosk Games & Digital Experiences",
           "Custom Web & Mobile App Development Solutions",
         ]}
         imageUrl={servicebrief}

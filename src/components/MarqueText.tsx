@@ -73,15 +73,19 @@ const MarqueText = () => {
             <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
               marketing campaigns
             </span>
+            , expert{" "}
+            <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
+              financial advisory
+            </span>
             , and the creation of{" "}
             <span className="underline underline-offset-2 decoration-1 decoration-zinc-500 font-normal">
               unique corporate and customized gift items
             </span>
             . Whether you need eye-catching promotional materials, strategic
-            marketing initiatives, or memorable branded gifts, our team is
-            committed to providing exceptional quality and creativity at every
+            marketing initiatives, financial guidance, or memorable branded gifts, our team is
+            committed to providing exceptional quality and expertise at every
             stage. Partner with us to transform your ideas into impactful
-            results that leave a lasting impression.
+            results that drive growth and leave a lasting impression.
             <div className="w-full h-px bg-[#03534c] my-6 md:my-10"></div>
             {/* Interactive Services Section */}
             <div className="flex flex-col gap-3 md:gap-4">

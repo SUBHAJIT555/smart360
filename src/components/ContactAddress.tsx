@@ -43,9 +43,10 @@ const ContactAddress = () => {
           variants={fadeInUp}
           className="text-lg text-[#03534c] mb-10 max-w-3xl"
         >
-          We're here to help you with your event planning, digital solutions,
-          and creative needs. Reach out to our team for personalized solutions
-          tailored to your needs.
+          We're here to help you with comprehensive solutions including event management,
+          corporate gift items, digital and creative agency services, and expert financial
+          advisory. Contact our team for personalized solutions tailored to elevate your
+          business.
         </motion.p>
         <div className="flex flex-col md:flex-row gap-8">
           <motion.div
