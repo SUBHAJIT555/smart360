@@ -43,10 +43,10 @@ const ContactAddress = () => {
           variants={fadeInUp}
           className="text-lg text-[#03534c] mb-10 max-w-3xl"
         >
-          We're here to help you with comprehensive solutions including event management,
-          corporate gift items, digital and creative agency services, and expert financial
-          advisory. Contact our team for personalized solutions tailored to elevate your
-          business.
+          We're here to help you with comprehensive solutions including event
+          management, corporate gift items, digital and creative agency
+          services, and expert financial advisory. Contact our team for
+          personalized solutions tailored to elevate your business.
         </motion.p>
         <div className="flex flex-col md:flex-row gap-8">
           <motion.div
@@ -145,7 +145,27 @@ const ContactAddress = () => {
                       →
                     </span>
                     <span className="text-[#03534c] group-hover:text-[#0AA79A]">
-                      call
+                      Mobile
+                    </span>
+                  </div>
+                  <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
+                </motion.a>
+                <motion.a
+                  variants={fadeInUp}
+                  href="tel:+971043805587"
+                  target="_blank"
+                  className="group relative text-[#03534c] text-xl transition-all duration-300 hover:translate-x-2 flex items-center justify-between"
+                >
+                  <div className="flex items-center">
+                    <FaPhone className="mr-3 text-[#03534c] group-hover:text-[#0AA79A]" />
+                    <span>+971 04 380 5587</span>
+                  </div>
+                  <div className="flex items-center">
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 mr-2">
+                      →
+                    </span>
+                    <span className="text-[#03534c] group-hover:text-[#0AA79A]">
+                      Landline
                     </span>
                   </div>
                   <span className="absolute bottom-0 left-0 w-0 h-px bg-[#0AA79A] group-hover:w-full transition-all duration-300"></span>
