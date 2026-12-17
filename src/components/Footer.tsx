@@ -2,11 +2,14 @@ import CustomButton from "./ui/CustomButton";
 import { Link } from "react-router";
 import { motion } from "framer-motion";
 import { useForm, type FieldValues } from "react-hook-form";
-import { useState } from "react";
+import { useRef, useState } from "react";
+import Turnstile, { type TurnstileHandle } from "./Turnstile";
 import smart360Icon from "../assets/companyLogo/Smart360.webp";
 
 const Footer = () => {
   const [message, setMessage] = useState<string>("");
+  const [captchaToken, setCaptchaToken] = useState<string | null>(null);
+  const turnstileRef = useRef<TurnstileHandle>(null);
   const {
     register,
     handleSubmit,
@@ -19,10 +22,14 @@ const Footer = () => {
   });
 
   const onSubmit = async (data: FieldValues) => {
+    if (!captchaToken) return;
+
     try {
       const formData = new FormData();
       formData.append("email", data.email);
       formData.append("formType", "newsletter");
+      // Token only. send-enquiry.php does not call Siteverify.
+      formData.append("cf-turnstile-response", captchaToken);
 
       const response = await fetch(
         `send-enquiry.php`,
@@ -43,6 +50,7 @@ const Footer = () => {
       setTimeout(() => setMessage(""), 3000);
 
       reset();
+      turnstileRef.current?.reset();
     } catch (error) {
       console.error(error);
       if (error instanceof Error) {
@@ -354,11 +362,18 @@ const Footer = () => {
                     placeholder="Enter Your Email"
                     className="w-full mt-5 px-4 py-3 bg-transparent border border-[#aef6c7] rounded-lg text-[#e1e1e1] placeholder:text-[#aef6c7]/50 text-md focus:outline-none focus:border-[#e1e1e1] focus:ring-1 focus:ring-[#e1e1e1] hover:border-[#e1e1e1] transition-all duration-300 ease-in-out"
                   />
+                  <Turnstile
+                    ref={turnstileRef}
+                    theme="dark"
+                    size="compact"
+                    className="mt-4"
+                    onChange={setCaptchaToken}
+                  />
                   <CustomButton
                     type="submit"
                     className="h-[50px] w-fit bg-transparent! border! border-[#aef6c7]! text-[#aef6c7]! mt-5"
                     text={isSubmitting ? "Submitting..." : "Subscribe Us"}
-                    disabled={isSubmitting}
+                    disabled={isSubmitting || !captchaToken}
                   />
                 </form>
                 {message && (

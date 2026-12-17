@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import CustomButton from "./ui/CustomButton";
+import Turnstile, { type TurnstileHandle } from "./Turnstile";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 
@@ -52,6 +53,8 @@ export default function ContactForm() {
     null
   );
   const [message, setMessage] = useState<string>("");
+  const [captchaToken, setCaptchaToken] = useState<string | null>(null);
+  const turnstileRef = useRef<TurnstileHandle>(null);
 
   const onSubmit = async (data: FormData) => {
     console.log(data);
@@ -60,8 +63,11 @@ export default function ContactForm() {
     if (data.website) {
       // Honeypot filled, treat as success silently
       reset();
+      turnstileRef.current?.reset();
       return;
     }
+
+    if (!captchaToken) return;
 
     try {
       const formData = new FormData();
@@ -73,6 +79,8 @@ export default function ContactForm() {
       formData.append("email", data.email);
       formData.append("details", data.details);
       formData.append("formType", "contact");
+      // Token only. send-enquiry.php does not call Siteverify.
+      formData.append("cf-turnstile-response", captchaToken);
 
       const response = await fetch(`send-enquiry.php`, {
         method: "POST",
@@ -89,6 +97,7 @@ export default function ContactForm() {
 
       setSubmitStatus("success");
       reset();
+      turnstileRef.current?.reset();
       // Hide message after 1 second and show form again
       setTimeout(() => setSubmitStatus(null), 3000);
     } catch (error) {
@@ -276,11 +285,19 @@ export default function ContactForm() {
               </span>
             </div>
 
+            <Turnstile
+              ref={turnstileRef}
+              theme="light"
+              size="flexible"
+              className="mt-6"
+              onChange={setCaptchaToken}
+            />
+
             {/* Submit */}
             <div className="flex justify-end mt-6 sm:mt-8">
               <CustomButton
                 type="submit"
-                disabled={isSubmitting}
+                disabled={isSubmitting || !captchaToken}
                 className="h-[50px] w-fit bg-[#03534c]! text-[#aef6c7]! text-lg sm:text-xl"
                 text={isSubmitting ? "Sending..." : "SEND YOUR INQUIRY"}
               />
